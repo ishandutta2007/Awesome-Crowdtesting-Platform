@@ -1,519 +1,767 @@
 # Awesome-Crowdtesting-Platform
 
-Markdown
-## Top Dark Web Monitoring Tools Ecosystem
 
+## Top Crowdtesting Platforms Ecosystem
 
 **Curated List of SaaS/Hosted Platforms & Open-Source GitHub Projects**  
-*Focused on Dark Web Monitoring, Breach Intelligence, Credential Exposure, Threat Intelligence, Ransomware Monitoring, Brand Protection & Underground Intelligence*  
+*Focused on Crowdsourced Software Testing, Real-World QA, Mobile & Web Testing, Usability Testing, Localization, Accessibility, Device Coverage & Human-in-the-Loop Quality Assurance*  
 **Last updated: August 2026**
 
+This repository tracks notable **SaaS/hosted platforms** and **open-source projects** for **Crowdtesting Platforms**. These platforms use distributed communities of professional testers, end users, QA specialists, and domain experts to test software across real devices, browsers, operating systems, geographies, languages, networks, payment methods, and real-world usage conditions.
 
-This repository tracks notable **SaaS/hosted platforms** and **open-source projects** for **Dark Web Monitoring**. These tools monitor, index, search, correlate, and analyze information from dark-web forums, marketplaces, leak sites, ransomware sites, paste sites, underground communities, Telegram channels, credential dumps, stealer logs, and other sources of cyber-threat intelligence.
+**Examples** include Applause, Testlio, UserTesting, Ferpection, Global App Testing, BetaTesting, Ubertesters, Digivante, Centercode, and Crowd4Test.
 
+Crowdtesting overlaps heavily with **Software Testing, QA-as-a-Service, Manual Testing, Exploratory Testing, Mobile Testing, Browser Testing, Usability Testing, User Research, Beta Testing, Localization Testing, Accessibility Testing, Payments Testing, Device Testing, Test Automation, Bug Bounty Programs, and Human-in-the-Loop AI Evaluation**.
 
-**Examples** include Constella Intelligence, DarkOwl, Recorded Future, Flare, SOCRadar, Cyble, SpyCloud, ZeroFox, Flashpoint, Searchlight Cyber, and other dark-web intelligence and exposure-monitoring platforms.
+**Open-source emphasis**: This repository is heavily expanded with open-source projects that can provide the building blocks for self-hosted crowdtesting systems — including test management, test execution, device farms, browser automation, mobile automation, remote device control, bug tracking, test reporting, CI/CD integration, and distributed test execution.
 
-
-Dark Web Monitoring overlaps heavily with **Cyber Threat Intelligence (CTI), Digital Risk Protection (DRP), Brand Protection, External Attack Surface Management (EASM), Cyber Asset Attack Surface Management (CAASM), Credential Exposure Monitoring, Data Leak Monitoring, Ransomware Intelligence, Threat Actor Intelligence, Fraud Intelligence, and Security Operations**.
-
-
-**Open-source emphasis**: This repository is heavily expanded with open-source tools for Tor/onion discovery, dark-web crawling, breach monitoring, threat-intelligence collection, OSINT investigation, IOC extraction, threat-actor research, paste monitoring, graph analysis, and intelligence aggregation. A complete commercial Dark Web Monitoring platform generally combines many of these capabilities behind a proprietary data-collection and intelligence layer.
-
-
-Open-source projects such as **AIL Project, TorBot, Ahmia, Robin, darkdump, OnionSearch, ThreatIntel-Platform, MISP, OpenCTI, and IntelligenceX-compatible tooling** can provide important building blocks for self-hosted dark-web intelligence systems. The current open-source ecosystem is fragmented, so many projects provide a specific collection, search, analysis, or correlation capability rather than being a complete replacement for commercial platforms. :contentReference[oaicite:0]{index=0}
-
+There is an important distinction between **crowdtesting platforms** and **open-source testing infrastructure**. Commercial platforms such as Applause and Testlio provide the tester community, recruitment, vetting, project management, test orchestration, payments, triage, and customer-facing workflow. Open-source projects generally provide the technical infrastructure needed to build a similar system, but do not provide a ready-made global tester marketplace.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites or GitHub repositories.
 
-
 ## Table of Contents
-
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [Additional Strong Open-Source Options](#additional-strong-open-source-options)
-- [Open-Source Dark Web Monitoring Stack](#open-source-dark-web-monitoring-stack)
-- [Important Dark Web Monitoring Concepts](#important-dark-web-monitoring-concepts)
+- [Open-Source Crowdtesting Stack](#open-source-crowdtesting-stack)
+- [Important Crowdtesting Concepts](#important-crowdtesting-concepts)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
-
 ## SaaS/Hosted Platforms
 
+- **[Applause](https://www.applause.com/)**  
+  One of the largest managed crowdtesting platforms, connecting enterprises with a large global community of independent testers for functional, exploratory, mobile, localization, accessibility, payments, UX, and other testing. Applause states that its community includes more than 1.5 million independent experts and end users. 
 
-- **[Constella Intelligence](https://constella.ai/)**  
-  Digital identity intelligence and exposure-monitoring platform aggregating compromised credentials, personal information, digital identities, and cybercrime intelligence.
+- **[Testlio](https://www.testlio.com/)**  
+  Managed crowdsourced testing platform combining a global vetted tester community with AI-powered orchestration, test-cycle management, QA workflows, and real-world device and market coverage. Testlio reports coverage across 600K+ devices, 150+ countries, and 100+ languages. 
 
+- **[UserTesting](https://www.usertesting.com/)**  
+  Human insight and user-testing platform allowing companies to recruit participants and collect feedback on websites, applications, prototypes, products, and digital experiences.
 
-- **[DarkOwl](https://www.darkowl.com/)**  
-  Dark-web intelligence platform providing searchable and machine-readable access to dark-web content, including forums, marketplaces, paste sites, and other underground sources.
+- **[Ferpection](https://www.ferpection.com/)**  
+  UX and user-testing platform combining a community of testers with usability testing, qualitative feedback, and digital experience research.
 
+- **[Global App Testing](https://www.globalapptesting.com/)**  
+  Crowdsourced software testing platform providing professional testers and representative users across global markets, devices, languages, demographics, and real-world contexts. Its community includes more than 100,000 testing professionals. 
 
-Recommended Open-Source Combinations
+- **[BetaTesting](https://betatesting.com/)**  
+  Beta-testing platform that helps companies recruit targeted participants to test products, applications, websites, and connected experiences before launch.
 
-Basic Dark-Web Search
+- **[Ubertesters](https://ubertesters.com/)**  
+  Crowdsourced testing platform providing distributed QA testers, mobile/web testing, localization, usability testing, and managed testing services.
 
-Tor + Ahmia + OnionSearch + TorBot
+- **[Digivante](https://www.digivante.com/)**  
+  Digital experience and crowdtesting platform combining human testing with automation for websites and applications. Digivante reports a globally distributed community covering 150+ countries and thousands of device configurations. 
 
-A simple self-hosted foundation for searching and crawling known onion services.
+- **[Centercode](https://www.centercode.com/)**  
+  Product validation and beta-management platform for recruiting participants, managing beta programs, collecting feedback, tracking issues, and coordinating product testing.
 
-Dark-Web Intelligence Platform
+- **[Crowd4Test](https://www.crowd4test.com/)**  
+  Crowdsourced testing service connecting organizations with distributed testers for functional, usability, mobile, web, and other software testing activities.
 
-AIL Project + Tor + OpenSearch + PostgreSQL
+- **[Testbirds](https://www.testbirds.com/)**  
+  Crowdtesting and digital quality platform using a global community of testers for functional testing, usability testing, mobile testing, IoT testing, and UX research.
 
-Use AIL for collection and processing, Tor for onion connectivity, and OpenSearch/PostgreSQL for searchable intelligence storage.
+- **[Digivante Crowdtesting](https://www.digivante.com/crowdtesting-community/)**  
+  Global crowdtesting community providing vetted testers across countries, devices, and time zones for large-scale website and application testing. 
 
-AI-Powered Dark-Web Investigation
+- **[uTest](https://www.utest.com/)**  
+  Global software testing community operated by Applause, connecting testers and digital experts with software testing projects across many device, OS, and geographic configurations.
 
-Robin + Tor + Local LLM/Ollama + OpenSearch
+- **[Test IO](https://test.io/)**  
+  Crowdsourced software testing platform providing real-device testing and distributed QA services.
 
-Use Robin for automated search, filtering, IOC extraction, and investigation summaries, while using local models where appropriate. 
-GitHub
+- **[Testlio Enterprise](https://www.testlio.com/crowdsourced-testing)**  
+  Enterprise-focused crowdsourced testing service combining vetted testers, managed test cycles, integrations, and AI-assisted orchestration.
 
-Threat Intelligence Platform
+- **[Userfeel](https://www.userfeel.com/)**  
+  Usability-testing platform providing access to testers for recorded user tests and qualitative UX research.
 
-MISP + OpenCTI + AIL
+- **[Userbrain](https://www.userbrain.com/)**  
+  Remote usability-testing service providing recurring user recordings and feedback on websites and digital products.
 
-Use AIL as the dark-web collection layer, MISP for structured IOC intelligence, and OpenCTI for threat-actor and relationship modeling.
+- **[Userlytics](https://www.userlytics.com/)**  
+  User research and usability-testing platform supporting moderated and unmoderated research with recruited participants.
 
-Credential Exposure Monitoring
+- **[Lookback](https://lookback.com/)**  
+  User research platform for remote usability studies, interviews, moderated sessions, and participant feedback.
 
-HIBP + Leak/Breach APIs + AIL + OpenSearch
+- **[Maze](https://maze.co/)**  
+  Product discovery and research platform combining prototype testing, usability studies, surveys, interviews, and participant insights.
 
-Monitor organizational domains, email addresses, usernames, and other approved selectors across available breach and intelligence sources.
+- **[UserZoom](https://www.userzoom.com/)**  
+  Digital experience research platform providing usability testing, participant recruitment, surveys, interviews, and UX insights.
 
-External + Dark-Web Intelligence
+- **[Loop11](https://www.loop11.com/)**  
+  Remote usability-testing and user-research platform for websites and digital products.
 
-Amass + Subfinder + httpx + AIL + MISP + OpenCTI
+- **[Trymata](https://trymata.com/)**  
+  User-testing and UX research platform providing recorded usability sessions and participant feedback.
 
-Connect external attack-surface discovery with underground intelligence to understand both the organization's Internet exposure and associated threat activity.
+- **[PlaybookUX](https://www.playbookux.com/)**  
+  User research and usability-testing platform offering participant recruitment, interviews, moderated testing, and unmoderated studies.
 
-Full Open-Source Dark-Web Intelligence Stack
+- **[Respondent](https://www.respondent.io/)**  
+  Research participant recruitment platform used for user research, interviews, product studies, and specialized testing populations.
 
-Tor → AIL/TorBot/Robin → Kafka/NiFi → Extraction → Entity Resolution → OpenSearch/PostgreSQL → MISP/OpenCTI → Neo4j → Grafana → SOC/SOAR
+- **[User Interviews](https://www.userinterviews.com/)**  
+  Participant recruitment platform for UX research, product research, interviews, surveys, and testing programs.
 
-This architecture approximates the major functional layers of commercial dark-web intelligence platforms while keeping the individual components replaceable and self-hostable.
+- **[Testbirds](https://www.testbirds.com/)**  
+  European crowdtesting and UX testing provider using a global tester community for real-world testing and digital-quality assurance.
 
-Important Dark Web Monitoring Concepts
+- **[Test IO](https://test.io/)**  
+  Crowdsourced testing platform focused on continuous testing with real users and devices.
 
-A complete dark-web monitoring platform typically combines several capabilities:
+- **[Crowdtesting](https://www.crowdtesting.com/)**  
+  Crowd-based software quality testing model connecting organizations with distributed testing communities.
 
-Dark Web Monitoring — Continuous monitoring of underground sources for relevant intelligence.
+## Open-Source GitHub Projects
 
-Deep Web Monitoring — Monitoring sources not indexed by conventional search engines.
+> **Important:** There are relatively few true open-source equivalents to Applause/Testlio because their core competitive advantage is the **managed global tester network**, not merely the software platform. The projects below are therefore best understood as open-source building blocks for creating a self-hosted crowdtesting platform.
 
-Tor Monitoring — Monitoring .onion services.
+- **[OpenTMI](https://github.com/OpenTMI/opentmi)**  
+  Open-source Test Management Infrastructure for IoT and embedded systems. It stores software builds, test cases, test results, devices, logs, and test-related resources, making it particularly useful for distributed device-testing environments. 
 
-I2P Monitoring — Monitoring I2P-based underground resources.
+- **[OpenTest](https://github.com/mcdcorp/opentest)**  
+  Open-source functional test automation framework for web applications, mobile applications, and APIs. It supports distributed actors that can execute tests across different machines and networks. 
 
-Underground Forum Monitoring — Monitoring cybercrime and illicit forums.
+- **[GADS](https://github.com/shamanec/GADS)**  
+  Self-hosted open-source device farm for remote control and Appium test execution across iOS, Android, and selected smart-TV platforms. Useful for building an internal real-device testing layer. 
 
-Marketplace Monitoring — Monitoring underground marketplaces.
+- **[Appium](https://github.com/appium/appium)**  
+  Open-source cross-platform automation ecosystem for testing native, hybrid, and mobile web applications on iOS, Android, and other platforms.
 
-Ransomware Leak Monitoring — Monitoring ransomware groups' victim-publication sites.
+- **[Selenium](https://github.com/SeleniumHQ/selenium)**  
+  Open-source browser automation framework and one of the foundational technologies for distributed web testing.
 
-Data Leak Monitoring — Detecting organizational information appearing in leaks.
+- **[Playwright](https://github.com/microsoft/playwright)**  
+  Open-source end-to-end browser automation framework supporting Chromium, Firefox, and WebKit with parallel and cross-browser execution.
 
-Credential Leak Monitoring — Detecting exposed usernames and passwords.
+- **[Cypress](https://github.com/cypress-io/cypress)**  
+  Open-source end-to-end web testing framework with browser-based execution, debugging, and CI integration.
 
-Infostealer Monitoring — Monitoring stolen browser/session/credential information.
+- **[WebdriverIO](https://github.com/webdriverio/webdriverio)**  
+  Open-source browser and mobile automation framework built around WebDriver and Appium.
 
-Stealer Log Monitoring — Monitoring intelligence derived from malware logs.
+- **[TestCafe](https://github.com/DevExpress/testcafe)**  
+  Open-source end-to-end web testing framework designed for browser automation.
 
-Paste Monitoring — Monitoring public and underground paste sites.
+- **[Robot Framework](https://github.com/robotframework/robotframework)**  
+  Open-source automation framework supporting acceptance testing, acceptance test-driven development, and robotic process automation.
 
-Telegram Monitoring — Monitoring relevant public channels and groups.
+- **[Robot Framework Browser](https://github.com/MarketSquare/robotframework-browser)**  
+  Robot Framework library built on Playwright for modern browser automation and end-to-end testing.
 
-Threat Actor Monitoring — Tracking known cybercriminal groups and personas.
+- **[pytest](https://github.com/pytest-dev/pytest)**  
+  Popular open-source Python testing framework that can serve as the execution engine for distributed automated testing infrastructure.
 
-Cybercrime Forum Monitoring — Monitoring underground communities.
+- **[JUnit](https://github.com/junit-team/junit5)**  
+  Open-source Java testing framework widely used in CI/CD and automated test execution.
 
-Brand Monitoring — Detecting unauthorized references to an organization or brand.
+- **[TestNG](https://github.com/testng-team/testng)**  
+  Open-source Java testing framework supporting parallel execution and advanced test configuration.
 
-Executive Monitoring — Monitoring exposure of executives and employees.
+- **[k6](https://github.com/grafana/k6)**  
+  Open-source performance and load-testing tool suitable for distributed testing pipelines.
 
-VIP Monitoring — Monitoring high-value identities and accounts.
+- **[JMeter](https://github.com/apache/jmeter)**  
+  Apache open-source load and performance testing framework supporting distributed test execution.
 
-Domain Monitoring — Monitoring domains and subdomains.
+- **[Locust](https://github.com/locustio/locust)**  
+  Open-source Python-based load-testing framework capable of distributed execution.
 
-Email Monitoring — Monitoring organizational email addresses.
+- **[Gatling](https://github.com/gatling/gatling)**  
+  Open-source load and performance-testing framework designed for high-scale automated testing.
 
-Username Monitoring — Tracking usernames across sources.
+- **[TestLink](https://github.com/TestLinkOpenSourceTRMS/testlink-code)**  
+  Open-source test management system for organizing test cases, test plans, executions, requirements, and results.
 
-Credential Monitoring — Detecting exposed authentication information.
+- **[Kiwi TCMS](https://github.com/kiwitcms/Kiwi)**  
+  Open-source test management system for organizing test cases, test plans, test runs, environments, and execution results.
 
-Password Exposure Monitoring — Detecting known password exposure.
+- **[QA Studio](https://qastudio.dev/)**  
+  Open-source, self-hostable test-management platform designed for modern QA teams, with test management, API capabilities, and CI-oriented workflows. 
 
-Session Cookie Monitoring — Detecting exposed authentication/session artifacts.
+- **[Testrium](https://testrium.github.io/testrium/)**  
+  Open-source self-hosted test-management system providing test cases, execution tracking, Jira integration, reporting, and Docker-based deployment. 
 
-API Key Monitoring — Detecting leaked API credentials.
+- **[ThoroTest](https://github.com/ecamuto/thorotest)**  
+  Self-hosted test-management platform combining manual and automated test results, requirements traceability, CI integration, and test-as-code workflows. Note that its current license is source-available rather than OSI-approved open source. 
 
-Cloud Credential Monitoring — Detecting exposed cloud authentication material.
+- **[Allure Report](https://github.com/allure-framework/allure2)**  
+  Open-source test reporting framework that generates detailed reports from automated test execution.
 
-Source-Code Leak Monitoring — Detecting source code and secrets exposure.
+- **[ReportPortal](https://github.com/reportportal/reportportal)**  
+  Open-source test automation reporting and analytics platform with integrations for distributed testing and CI/CD environments.
 
-Repository Monitoring — Monitoring public repositories for sensitive information.
+- **[BrowserStack Automate integrations](https://github.com/BrowserStack)**  
+  Community and integration tooling around browser/device testing workflows. The BrowserStack service itself is hosted and proprietary.
 
-Secret Scanning — Identifying accidentally exposed secrets.
+- **[Selenoid](https://github.com/aerokube/selenoid)**  
+  Open-source Selenium-compatible browser automation server optimized for lightweight containerized parallel execution.
 
-Data Dump Monitoring — Monitoring leaked databases and data dumps.
+- **[Moon](https://github.com/aerokube/moon)**  
+  Kubernetes-oriented browser automation infrastructure for large-scale Selenium and Playwright execution.
 
-PII Exposure Monitoring — Detecting exposed personal information.
+- **[Zalenium](https://github.com/zalando/zalenium)**  
+  Open-source Selenium grid extension supporting scalable browser test execution and containerized environments.
 
-Identity Exposure Monitoring — Monitoring compromised digital identities.
+- **[Selenium Grid](https://github.com/SeleniumHQ/selenium)**  
+  Distributed browser-testing infrastructure for executing tests across multiple machines, browsers, and operating systems.
 
-Employee Exposure Monitoring — Tracking compromised corporate identities.
+- **[Appium Inspector](https://github.com/appium/appium-inspector)**  
+  Open-source graphical interface for inspecting mobile applications and creating/debugging Appium automation workflows.
 
-Third-Party Exposure Monitoring — Monitoring suppliers and partners.
+- **[Maestro](https://github.com/mobile-dev-inc/maestro)**  
+  Open-source mobile UI testing framework supporting Android and iOS automation.
 
-Supply-Chain Intelligence — Monitoring risks associated with external organizations.
+- **[Detox](https://github.com/wix/Detox)**  
+  Gray-box end-to-end testing framework for React Native applications.
 
-Threat Intelligence — Collecting intelligence about threats and adversaries.
+- **[Espresso](https://github.com/android/android-test)**  
+  Android testing framework for UI and application testing.
 
-Cyber Threat Intelligence — Security-focused intelligence collection and analysis.
+- **[XCTest](https://github.com/apple/swift-corelibs-xctest)**  
+  Open-source Swift testing components that can support automated Apple-platform testing workflows.
 
-Digital Risk Protection — Monitoring external digital threats.
+## Additional Strong Open-Source Options
 
-Digital Risk Monitoring — Continuous monitoring of online exposure.
+The following projects are not complete crowdtesting platforms, but are useful components for building a self-hosted system.
 
-External Attack Surface Management — Monitoring externally observable infrastructure.
+### Test Management
 
-Attack Surface Discovery — Finding Internet-facing assets.
+- **[OpenTMI](https://github.com/OpenTMI/opentmi)** — Test management infrastructure with strong device/build/test-result relationships.
+- **[TestLink](https://github.com/TestLinkOpenSourceTRMS/testlink-code)** — Open-source test case and test-plan management.
+- **[Kiwi TCMS](https://github.com/kiwitcms/Kiwi)** — Test case and test-run management.
+- **[QA Studio](https://qastudio.dev/)** — Modern open-source test management.
+- **[Testrium](https://testrium.github.io/testrium/)** — Self-hosted test-case management and execution.
+- **[ReportPortal](https://github.com/reportportal/reportportal)** — Test-result analysis and reporting.
+- **[Allure](https://github.com/allure-framework/allure2)** — Test reporting.
 
-Brand Protection — Protecting brands against abuse and impersonation.
+### Browser Testing
 
-Executive Protection Intelligence — Monitoring threats and exposure associated with executives.
+- **[Selenium](https://github.com/SeleniumHQ/selenium)** — Distributed browser automation.
+- **[Playwright](https://github.com/microsoft/playwright)** — Modern cross-browser automation.
+- **[Cypress](https://github.com/cypress-io/cypress)** — End-to-end browser testing.
+- **[WebdriverIO](https://github.com/webdriverio/webdriverio)** — WebDriver/Appium automation.
+- **[TestCafe](https://github.com/DevExpress/testcafe)** — Browser automation.
+- **[Selenoid](https://github.com/aerokube/selenoid)** — Containerized Selenium execution.
+- **[Selenium Grid](https://github.com/SeleniumHQ/selenium)** — Distributed browser execution.
+- **[Robot Framework](https://github.com/robotframework/robotframework)** — Keyword-driven automation.
 
-Fraud Intelligence — Monitoring fraud-related underground activity.
+### Mobile & Real-Device Testing
 
-Cybercrime Intelligence — Intelligence about criminal ecosystems.
+- **[Appium](https://github.com/appium/appium)** — Cross-platform mobile automation.
+- **[GADS](https://github.com/shamanec/GADS)** — Self-hosted mobile/device farm.
+- **[Maestro](https://github.com/mobile-dev-inc/maestro)** — Mobile UI testing.
+- **[Detox](https://github.com/wix/Detox)** — React Native end-to-end testing.
+- **[Appium Inspector](https://github.com/appium/appium-inspector)** — Mobile application inspection.
+- **[Android Test](https://github.com/android/android-test)** — Android testing infrastructure.
+- **[OpenTMI](https://github.com/OpenTMI/opentmi)** — Device/build/test management.
 
-Threat Actor Intelligence — Profiling adversaries and their activities.
+### Distributed Test Execution
 
-Threat Actor Tracking — Following activity over time.
+- **[Selenium Grid](https://github.com/SeleniumHQ/selenium)** — Distributed browser execution.
+- **[Selenoid](https://github.com/aerokube/selenoid)** — Containerized browser execution.
+- **[OpenTest](https://github.com/mcdcorp/opentest)** — Distributed test actors and execution.
+- **[pytest-xdist](https://github.com/pytest-dev/pytest-xdist)** — Distributed Python test execution.
+- **[JMeter](https://github.com/apache/jmeter)** — Distributed load testing.
+- **[Locust](https://github.com/locustio/locust)** — Distributed performance testing.
+- **[Gatling](https://github.com/gatling/gatling)** — High-scale performance testing.
 
-Threat Actor Attribution — Associating activity with likely actors.
-
-Threat Actor Profiling — Building structured actor profiles.
-
-TTP Tracking — Tracking tactics, techniques, and procedures.
-
-MITRE ATT&CK Mapping — Mapping threat activity to ATT&CK techniques.
-
-Ransomware Intelligence — Tracking ransomware groups and victims.
-
-Ransomware Group Tracking — Monitoring ransomware operations.
-
-Ransomware Victim Monitoring — Detecting organizational appearance on leak sites.
-
-Extortion Monitoring — Tracking extortion campaigns.
-
-Leak-Site Monitoring — Monitoring data-publication infrastructure.
-
-IOC Extraction — Extracting indicators of compromise.
-
-IOC Correlation — Connecting indicators across sources.
-
-IOC Enrichment — Adding context to indicators.
-
-Indicator Lifecycle Management — Tracking indicator validity over time.
-
-IP Intelligence — Intelligence associated with IP addresses.
-
-Domain Intelligence — Intelligence associated with domains.
-
-URL Intelligence — Intelligence associated with URLs.
-
-Hash Intelligence — Intelligence associated with file hashes.
-
-Cryptocurrency Intelligence — Tracking blockchain addresses and transactions.
-
-Wallet Monitoring — Monitoring cryptocurrency addresses associated with threats.
-
-Malware Intelligence — Intelligence about malicious software.
-
-Malware Family Tracking — Monitoring malware families.
-
-Stealer Intelligence — Intelligence from information-stealing malware.
-
-Botnet Intelligence — Tracking botnet infrastructure and activity.
-
-C2 Intelligence — Intelligence about command-and-control infrastructure.
-
-Phishing Intelligence — Monitoring phishing infrastructure.
-
-Impersonation Monitoring — Detecting impersonating websites and identities.
-
-Typosquatting Monitoring — Detecting malicious lookalike domains.
-
-Lookalike Domain Monitoring — Monitoring domains resembling legitimate organizations.
-
-Fake App Monitoring — Detecting malicious applications impersonating organizations.
-
-Fake Social Account Monitoring — Detecting impersonating social accounts.
-
-Counterfeit Monitoring — Detecting counterfeit products and brands.
-
-Fraud Monitoring — Monitoring fraud ecosystems.
-
-Credential Stuffing Intelligence — Tracking stolen credentials used in attacks.
-
-Account Takeover Intelligence — Monitoring indicators of compromised accounts.
-
-Initial Access Broker Monitoring — Tracking sale of access to compromised organizations.
-
-Access Broker Intelligence — Monitoring underground access brokers.
-
-Exploit Intelligence — Monitoring exploit availability and discussion.
-
-Zero-Day Intelligence — Monitoring discussion of newly discovered vulnerabilities.
-
-Vulnerability Intelligence — Connecting vulnerabilities with underground activity.
-
-Exploit Market Monitoring — Tracking exploit sales and discussions.
-
-Cybercrime Marketplace Monitoring — Monitoring underground commercial ecosystems.
-
-Forum Monitoring — Tracking discussions and posts.
-
-Keyword Monitoring — Triggering collection based on specified keywords.
-
-Selector Monitoring — Monitoring emails, domains, usernames, IPs, and other identifiers.
-
-Entity Extraction — Extracting people, organizations, domains, IPs, and other entities.
-
-Entity Resolution — Determining whether records refer to the same entity.
-
-Identity Resolution — Connecting aliases and digital identities.
-
-Threat Actor Alias Resolution — Connecting multiple actor aliases.
-
-Data Deduplication — Removing duplicate intelligence.
-
-Data Normalization — Standardizing heterogeneous intelligence.
-
-Data Enrichment — Adding contextual intelligence.
-
-Source Attribution — Tracking the origin of intelligence.
-
-Source Reliability Scoring — Measuring confidence in intelligence sources.
-
-Confidence Scoring — Assigning confidence to intelligence.
-
-Intelligence Correlation — Connecting related observations.
-
-Temporal Intelligence — Tracking how threats evolve over time.
-
-Historical Intelligence — Searching historical underground activity.
-
-Continuous Monitoring — Continuously evaluating selected sources and selectors.
-
-Real-Time Monitoring — Detecting relevant intelligence with minimal delay.
-
-Alerting — Notifying analysts when monitored information changes.
-
-Change Detection — Detecting changes to monitored pages or records.
-
-Snapshotting — Maintaining historical versions of monitored content.
-
-Web Archiving — Preserving intelligence for later investigation.
-
-Crawl Scheduling — Scheduling dark-web collection.
-
-Distributed Crawling — Scaling collection across multiple workers.
-
-Crawler Fingerprinting — Identifying collection behavior and source restrictions.
-
-Tor Circuit Management — Managing Tor connections and circuits.
-
-Onion Service Discovery — Finding .onion services.
-
-Onion Link Graphing — Mapping relationships between onion services.
-
-Dark-Web Search — Searching indexed underground content.
-
-Dark-Web Indexing — Building searchable indexes of collected content.
-
-Full-Text Search — Searching intelligence content at scale.
-
-Semantic Search — Searching intelligence by meaning.
-
-Vector Search — Embedding-based intelligence retrieval.
-
-LLM-Assisted Investigation — Using language models to summarize and correlate intelligence.
-
-AI Threat Intelligence — Applying AI to threat intelligence.
-
-Automated IOC Extraction — Automatically extracting technical indicators.
-
-Automated Entity Extraction — Automatically identifying relevant entities.
-
-Automated Threat Classification — Categorizing collected intelligence.
-
-AI-Powered Threat Actor Profiling — Building actor profiles using automated analysis.
-
-Intelligence Summarization — Generating analyst-friendly summaries.
-
-Natural-Language Intelligence Search — Asking questions over intelligence datasets.
-
-Knowledge Graph — Representing entities and relationships as a graph.
-
-Threat Intelligence Graph — Graph representation of indicators, actors, campaigns, and infrastructure.
-
-Dark-Web Knowledge Graph — Connecting underground entities and activity.
-
-Relationship Analysis — Identifying connections between entities.
-
-Link Analysis — Investigating relationships between intelligence objects.
-
-Campaign Tracking — Connecting activity into campaigns.
-
-Threat Cluster Analysis — Grouping related threat activity.
-
-Risk Scoring — Ranking observed intelligence according to risk.
-
-Exposure Scoring — Measuring organizational exposure.
-
-Priority Scoring — Prioritizing intelligence for analysts.
-
-Business Context Enrichment — Connecting intelligence to business information.
-
-Asset Context Enrichment — Connecting dark-web intelligence to organizational assets.
-
-Identity Context Enrichment — Connecting exposed information to identities.
-
-Threat-to-Asset Mapping — Connecting underground activity to organizational assets.
-
-Credential-to-Identity Mapping — Connecting exposed credentials to employees or accounts.
-
-Threat-to-Actor Mapping — Associating intelligence with threat actors.
-
-Threat-to-Infrastructure Mapping — Associating threats with technical infrastructure.
-
-Attack Path Intelligence — Connecting external intelligence to potential attack paths.
-
-Security Operations Integration — Feeding intelligence into SOC workflows.
-
-SIEM Integration — Sending intelligence into SIEM systems.
-
-SOAR Integration — Automating responses to intelligence findings.
-
-EDR Integration — Correlating threat intelligence with endpoint telemetry.
-
-TIP Integration — Integrating with threat-intelligence platforms.
-
-API-Based Intelligence — Providing intelligence through APIs.
-
-Webhook Alerting — Sending real-time intelligence events.
-
-Email Alerting — Delivering monitoring notifications through email.
-
-Slack/Teams Alerting — Sending intelligence notifications to collaboration systems.
-
-Case Management — Managing intelligence investigations.
-
-Investigation Workspaces — Organizing analyst investigations.
-
-Evidence Management — Preserving collected intelligence.
-
-Chain of Custody — Maintaining provenance for evidence.
-
-Operational Security — Protecting investigators and collection infrastructure.
-
-Source Compartmentalization — Separating collection infrastructure and identities.
-
-Legal/Compliance Controls — Ensuring collection and use complies with applicable laws.
-
-Data Retention — Managing intelligence retention periods.
-
-PII Handling — Protecting sensitive personal information.
-
-Credential Handling — Securely managing exposed credential information.
-
-Analyst Collaboration — Enabling multiple analysts to work on investigations.
-
-Threat Intelligence Sharing — Sharing structured intelligence with trusted communities.
-
-STIX/TAXII — Standardized exchange of threat intelligence.
-
-MISP Events — Structured threat-intelligence records.
-
-OpenCTI Knowledge Graph — Graph-based threat intelligence.
-
-YARA Intelligence — Using YARA rules as part of malware intelligence workflows.
-
-Sigma Intelligence — Using Sigma rules for detection engineering.
-
-Detection Engineering — Converting intelligence into security detections.
-
-Threat Hunting — Using intelligence to guide proactive investigations.
-
-Proactive Threat Intelligence — Identifying threats before incidents occur.
-
-Early Warning Intelligence — Detecting signals of emerging threats.
-
-Continuous Threat Exposure Management — Continuously identifying and prioritizing exposure.
-
-Digital Risk Protection — Reducing risks across external digital environments.
-
-Cyber Threat Exposure — Measuring organizational exposure to cyber threats.
-
-External Intelligence Fusion — Combining multiple intelligence sources.
-
-Multi-Source Correlation — Correlating independent sources for stronger intelligence.
-
-Intelligence Automation — Automating collection, processing, and dissemination.
-
-Intelligence-as-Code — Managing intelligence workflows programmatically.
-
-MCP Threat Intelligence — Exposing intelligence capabilities to AI agents through Model Context Protocol.
-
-Agentic Threat Intelligence — Using autonomous AI agents for intelligence collection and analysis.
-
-How to Contribute
-
-Fork the repo.
-
-Add/edit entries in README.md (follow the existing format).
-
-Include: name, official link or GitHub repository, 1–2 sentence description, and whether it is SaaS/hosted or open-source.
-
-Prefer projects with active repositories and meaningful documentation.
-
-For open-source projects, accurately identify the primary capability — dark-web crawling, search, breach monitoring, threat intelligence, OSINT, graph analysis, IOC enrichment, or supporting infrastructure.
-
-Do not label a general-purpose OSINT tool as a complete dark-web monitoring platform unless it actually provides dark-web monitoring functionality.
-
-Verify the project's current license before adding it.
-
-Do not include leaked datasets, stolen credentials, illicit marketplaces, or other unlawful data merely because they are publicly accessible.
-
-Submit a PR with a short explanation.
+### CI/CD Integration
+
+- **[Jenkins](https://github.com/jenkinsci/jenkins)** — Open-source CI/CD automation.
+- **[GitLab](https://github.com/gitlabhq/gitlabhq)** — DevOps and CI/CD platform with test integration.
+- **[Tekton](https://github.com/tektoncd/pipeline)** — Kubernetes-native CI/CD pipelines.
+- **[Argo Workflows](https://github.com/argoproj/argo-workflows)** — Kubernetes workflow engine useful for distributed test execution.
+- **[GitHub Actions](https://github.com/features/actions)** — Hosted CI/CD automation with extensive testing integrations.
+
+### Bug Tracking & Issue Management
+
+- **[MantisBT](https://github.com/mantisbt/mantisbt)** — Open-source bug tracking system.
+- **[Redmine](https://github.com/redmine/redmine)** — Open-source project and issue-management platform.
+- **[Plane](https://github.com/makeplane/plane)** — Open-source project-management and issue-tracking platform.
+- **[OpenProject](https://github.com/opf/openproject)** — Open-source project-management platform.
+- **[Taiga](https://github.com/taigaio/taiga-back)** — Open-source agile project management.
+
+### Remote Device & Infrastructure Management
+
+- **[GADS](https://github.com/shamanec/GADS)** — Self-hosted real-device farm.
+- **[Selenium Grid](https://github.com/SeleniumHQ/selenium)** — Distributed browser infrastructure.
+- **[Selenoid](https://github.com/aerokube/selenoid)** — Containerized browser infrastructure.
+- **[OpenTMI](https://github.com/OpenTMI/opentmi)** — Test/device/build relationships.
+- **[OpenTest](https://github.com/mcdcorp/opentest)** — Distributed test actors.
+
+### User Research & Feedback Infrastructure
+
+There are fewer mature open-source equivalents to UserTesting and UserZoom because participant recruitment and panel management are generally commercial services.
+
+Useful open-source building blocks include:
+
+- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** — Self-hosted surveys and participant feedback.
+- **[Formbricks](https://github.com/formbricks/formbricks)** — Open-source feedback and survey infrastructure.
+- **[Typebot](https://github.com/baptisteArno/typebot.io)** — Open-source conversational forms and feedback collection.
+- **[Open Web Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics)** — Self-hosted web analytics.
+- **[Matomo](https://github.com/matomo-org/matomo)** — Open-source web analytics and behavioral data collection.
+- **[PostHog](https://github.com/PostHog/posthog)** — Open-source product analytics, session recording, feature flags, and experimentation.
+
+### Test Data & Environment Management
+
+- **[WireMock](https://github.com/wiremock/wiremock)** — API mocking and service virtualization.
+- **[MockServer](https://github.com/mock-server/mockserver)** — HTTP/HTTPS service mocking.
+- **[LocalStack](https://github.com/localstack/localstack)** — Local cloud-service emulation for testing.
+- **[Testcontainers](https://github.com/testcontainers/testcontainers-java)** — Containerized dependencies for repeatable tests.
+- **[Docker](https://github.com/moby/moby)** — Containerized test environments.
+- **[Kubernetes](https://github.com/kubernetes/kubernetes)** — Infrastructure for large-scale distributed testing.
+
+### Observability & Test Analytics
+
+- **[Grafana](https://github.com/grafana/grafana)** — Test and QA dashboards.
+- **[Prometheus](https://github.com/prometheus/prometheus)** — Metrics collection.
+- **[OpenTelemetry](https://github.com/open-telemetry/opentelemetry-collector)** — Distributed telemetry.
+- **[Jaeger](https://github.com/jaegertracing/jaeger)** — Distributed tracing.
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** — Search and analytics.
+- **[Loki](https://github.com/grafana/loki)** — Log aggregation.
+
+### AI-Assisted Testing
+
+- **[OpenHands](https://github.com/All-Hands-AI/OpenHands)** — Open-source AI coding agent useful for generating and modifying tests.
+- **[SWE-agent](https://github.com/SWE-agent/SWE-agent)** — AI agent for software-engineering tasks that can assist with bug reproduction and test creation.
+- **[Cline](https://github.com/cline/cline)** — Open-source coding agent useful for AI-assisted test generation and debugging.
+- **[OpenTest](https://github.com/mcdcorp/opentest)** — Automation infrastructure that can serve as an execution layer for AI-generated tests.
+- **[Playwright](https://github.com/microsoft/playwright)** — Strong browser automation foundation for AI-generated end-to-end tests.
+- **[Appium](https://github.com/appium/appium)** — Mobile automation foundation for AI-generated mobile test flows.
+
+## Open-Source Crowdtesting Stack
+
+A true open-source equivalent to a commercial crowdtesting platform needs considerably more than a test runner. The architecture can be assembled from several layers:
+
+```text
+                         ┌──────────────────────────────────────┐
+                         │             Product Under Test        │
+                         │                                      │
+                         │ Web / Mobile / Desktop / API / IoT   │
+                         └──────────────────┬───────────────────┘
+                                            │
+                                            ▼
+                         ┌──────────────────────────────────────┐
+                         │          Crowd Orchestration           │
+                         │                                      │
+                         │ Tester Recruitment / Matching         │
+                         │ Test Cycles / Assignments             │
+                         │ Scheduling / Incentives               │
+                         │ Geographic & Device Targeting         │
+                         └──────────────────┬───────────────────┘
+                                            │
+                     ┌──────────────────────┼──────────────────────┐
+                     │                      │                      │
+                     ▼                      ▼                      ▼
+            ┌────────────────┐     ┌────────────────┐     ┌────────────────┐
+            │ Human Testers  │     │ Automated Tests│     │ Real Devices  │
+            │                │     │                │     │                │
+            │ QA Experts     │     │ Playwright     │     │ Android        │
+            │ End Users      │     │ Selenium       │     │ iOS            │
+            │ Domain Experts │     │ Appium         │     │ Smart TVs      │
+            │ Local Testers  │     │ Cypress        │     │ Browsers       │
+            └───────┬────────┘     └───────┬────────┘     └───────┬────────┘
+                    │                      │                      │
+                    └──────────────────────┼──────────────────────┘
+                                           │
+                                           ▼
+                         ┌──────────────────────────────────────┐
+                         │           Test Management              │
+                         │                                      │
+                         │ OpenTMI / TestLink / Kiwi TCMS       │
+                         │ QA Studio / Testrium                  │
+                         └──────────────────┬───────────────────┘
+                                            │
+                                            ▼
+                         ┌──────────────────────────────────────┐
+                         │          Test Execution Layer          │
+                         │                                      │
+                         │ Selenium / Playwright / Appium       │
+                         │ OpenTest / Robot Framework             │
+                         │ pytest / JUnit / Cypress                │
+                         └──────────────────┬───────────────────┘
+                                            │
+                         ┌──────────────────┼──────────────────┐
+                         │                  │                  │
+                         ▼                  ▼                  ▼
+                ┌────────────────┐ ┌────────────────┐ ┌────────────────┐
+                │ Web Browsers   │ │ Mobile Devices │ │ APIs / Backend │
+                │                │ │                │ │                │
+                │ Chrome         │ │ Android        │ │ REST           │
+                │ Firefox        │ │ iOS            │ │ GraphQL        │
+                │ Safari         │ │ Tablets        │ │ WebSockets     │
+                │ Edge           │ │ Smart TVs      │ │ Microservices  │
+                └───────┬────────┘ └───────┬────────┘ └───────┬────────┘
+                        │                  │                  │
+                        └──────────────────┼──────────────────┘
+                                           │
+                                           ▼
+                         ┌──────────────────────────────────────┐
+                         │        Results & Evidence              │
+                         │                                      │
+                         │ Screenshots / Video / Logs            │
+                         │ Network Data / Device Information      │
+                         │ Test Results / Reproduction Steps      │
+                         └──────────────────┬───────────────────┘
+                                            │
+                                            ▼
+                         ┌──────────────────────────────────────┐
+                         │       Reporting & Analytics             │
+                         │                                      │
+                         │ Allure / ReportPortal / Grafana        │
+                         │ Pass Rates / Coverage / Defects        │
+                         │ Tester Performance / Trends             │
+                         └──────────────────┬───────────────────┘
+                                            │
+                                            ▼
+                         ┌──────────────────────────────────────┐
+                         │        Bug & Issue Management           │
+                         │                                      │
+                         │ MantisBT / Redmine / Plane             │
+                         │ Jira / GitHub / GitLab                  │
+                         └──────────────────┬───────────────────┘
+                                            │
+                                            ▼
+                         ┌──────────────────────────────────────┐
+                         │             CI/CD Pipeline              │
+                         │                                      │
+                         │ Jenkins / GitLab CI / GitHub Actions  │
+                         │ Tekton / Argo Workflows                 │
+                         └──────────────────────────────────────┘
+
+```
+
+
+### Recommended Open-Source Combinations
+
+**Self-Hosted Test Management**
+
+`OpenTMI + TestLink/Kiwi TCMS + Allure`
+
+Use OpenTMI for test/build/device relationships, a test-management system for test planning, and Allure for reporting.
+
+**Distributed Web Crowdtesting**
+
+`Playwright + Selenium Grid + OpenTest + ReportPortal`
+
+Use browser automation for repeatable tests while allowing geographically distributed workers to execute test suites.
+
+**Real-Device Crowdtesting**
+
+`Appium + GADS + OpenTMI + Allure`
+
+Use GADS or another device-farm layer for physical devices, Appium for mobile automation, OpenTMI for test/device management, and Allure for results.
+
+**Human + Automated Testing**
+
+`Test Management + Crowd Workers + Playwright/Appium + ReportPortal`
+
+Human testers perform exploratory, usability, localization, accessibility, and edge-case testing while automated workers provide deterministic regression coverage.
+
+**Open-Source QA Platform**
+
+`OpenTMI + Playwright + Appium + Selenium Grid + ReportPortal + MantisBT + Jenkins`
+
+This provides a strong foundation for building a self-hosted QA/crowdtesting infrastructure.
+
+**Full Open-Source Crowdtesting Platform**
+
+`Tester Portal → Tester Matching → Test Management → Device/Browser Farm → Test Execution → Evidence Collection → AI Triage → Bug Tracking → Analytics → Payments`
+
+The major missing piece compared with Applause/Testlio is the **global tester marketplace and managed human operations layer**. That layer would need to be built independently using user registration, identity verification, tester qualification, geographic/device profiling, assignment algorithms, reputation scoring, payments, dispute resolution, and quality-control workflows.
+
+## Important Crowdtesting Concepts
+
+A complete crowdtesting ecosystem typically combines several capabilities:
+
+* **Crowdtesting** — Software testing performed by a distributed community of testers.
+* **Crowdsourced Testing** — Distributed testing using external contributors.
+* **QA-as-a-Service** — Outsourced software quality assurance.
+* **Managed Testing** — Vendor-managed testing operations.
+* **Global Testing** — Testing across countries and regions.
+* **Real-World Testing** — Testing under real customer conditions.
+* **Human-in-the-Loop Testing** — Combining humans with automated testing.
+* **Distributed QA** — QA executed across geographically distributed testers.
+* **Tester Community** — Network of independent software testers.
+* **Tester Marketplace** — Marketplace connecting customers with testers.
+* **Tester Recruitment** — Recruiting participants for testing.
+* **Tester Vetting** — Verifying tester skills and reliability.
+* **Tester Qualification** — Assessing testers for specialized projects.
+* **Tester Matching** — Matching testers to projects based on requirements.
+* **Tester Profiling** — Maintaining tester capabilities and device profiles.
+* **Tester Reputation** — Ranking testers based on historical performance.
+* **Tester Rating** — Measuring tester quality.
+* **Tester Performance Analytics** — Measuring tester productivity and accuracy.
+* **Tester Incentives** — Rewarding testers for successful testing.
+* **Tester Payments** — Paying testers for completed work.
+* **Tester Payout Management** — Managing distributed tester compensation.
+* **Test Assignment** — Assigning testing tasks to participants.
+* **Test Cycle Management** — Organizing testing into cycles.
+* **Test Campaign Management** — Managing large testing campaigns.
+* **Test Scheduling** — Scheduling testing activities.
+* **Test Prioritization** — Prioritizing tests based on risk.
+* **Test Planning** — Defining testing objectives and scope.
+* **Test Case Management** — Creating and maintaining test cases.
+* **Test Execution Management** — Tracking test execution.
+* **Exploratory Testing** — Human-driven discovery of unexpected defects.
+* **Manual Testing** — Human execution of test scenarios.
+* **Functional Testing** — Verifying application functionality.
+* **Regression Testing** — Verifying that changes do not break existing functionality.
+* **Smoke Testing** — Rapid validation of basic functionality.
+* **Sanity Testing** — Focused validation after changes.
+* **Integration Testing** — Testing component interactions.
+* **System Testing** — Testing complete systems.
+* **End-to-End Testing** — Testing complete user workflows.
+* **Acceptance Testing** — Validating software against acceptance criteria.
+* **Beta Testing** — Testing software with external users before release.
+* **Alpha Testing** — Early testing before public beta.
+* **User Acceptance Testing** — Customer-oriented validation.
+* **Usability Testing** — Measuring ease of use.
+* **UX Testing** — Evaluating user experience.
+* **User Research** — Understanding user behavior and needs.
+* **User Feedback** — Collecting qualitative and quantitative feedback.
+* **Participant Recruitment** — Recruiting representative users.
+* **Participant Screening** — Selecting appropriate participants.
+* **Participant Segmentation** — Grouping participants by demographics or behavior.
+* **Demographic Targeting** — Recruiting specific demographic groups.
+* **Geographic Targeting** — Recruiting testers from particular locations.
+* **Device Targeting** — Recruiting testers with specific devices.
+* **OS Targeting** — Testing specific operating-system versions.
+* **Browser Targeting** — Testing browser-specific behavior.
+* **Network Testing** — Testing under different network conditions.
+* **Localization Testing** — Validating localized software.
+* **Internationalization Testing** — Testing software for global readiness.
+* **Translation Testing** — Validating translated content.
+* **Accessibility Testing** — Testing accessibility for users with disabilities.
+* **Payments Testing** — Testing payment flows and payment instruments.
+* **Financial Testing** — Testing financial workflows.
+* **Security Testing** — Identifying security-related defects.
+* **Privacy Testing** — Validating privacy behavior.
+* **Performance Testing** — Measuring performance under load.
+* **Load Testing** — Testing behavior under expected load.
+* **Stress Testing** — Testing beyond expected capacity.
+* **Soak Testing** — Testing over extended periods.
+* **Compatibility Testing** — Testing across environments.
+* **Cross-Browser Testing** — Testing multiple browsers.
+* **Cross-Device Testing** — Testing multiple devices.
+* **Cross-Platform Testing** — Testing multiple platforms.
+* **Mobile Testing** — Testing mobile applications.
+* **Desktop Testing** — Testing desktop software.
+* **Web Testing** — Testing web applications.
+* **API Testing** — Testing APIs.
+* **IoT Testing** — Testing connected devices.
+* **Smart-TV Testing** — Testing connected television platforms.
+* **Automotive Testing** — Testing automotive digital systems.
+* **Wearable Testing** — Testing wearable applications.
+* **Game Testing** — Testing games and interactive applications.
+* **Voice Testing** — Testing voice interfaces.
+* **AI Testing** — Testing artificial-intelligence systems.
+* **LLM Evaluation** — Evaluating large-language-model behavior.
+* **Agentic AI Testing** — Testing autonomous AI agents.
+* **AI Safety Testing** — Testing AI systems for unsafe behavior.
+* **AI Red Teaming** — Adversarial evaluation of AI systems.
+* **Human Evaluation** — Human assessment of AI outputs.
+* **Model Quality Evaluation** — Measuring model performance.
+* **Prompt Testing** — Evaluating prompt behavior.
+* **Multimodal Testing** — Testing text/image/audio/video systems.
+* **Synthetic Testing** — Automated testing using generated scenarios.
+* **Automated Testing** — Machine-executed tests.
+* **Test Automation** — Automating repetitive test workflows.
+* **Browser Automation** — Automated browser interaction.
+* **Mobile Automation** — Automated mobile testing.
+* **API Automation** — Automated API testing.
+* **Distributed Test Execution** — Running tests across multiple workers.
+* **Parallel Testing** — Running tests simultaneously.
+* **Device Farm** — Infrastructure containing many real or virtual devices.
+* **Browser Farm** — Infrastructure containing many browser environments.
+* **Real Device Testing** — Testing on physical devices.
+* **Virtual Device Testing** — Testing on emulators and simulators.
+* **Remote Device Access** — Controlling physical devices remotely.
+* **Device Pool Management** — Managing available testing devices.
+* **Device Reservation** — Reserving devices for tests.
+* **Device Fingerprinting** — Recording device characteristics.
+* **Environment Management** — Managing testing environments.
+* **Test Data Management** — Managing test datasets.
+* **Test Data Generation** — Creating test data.
+* **Mocking** — Simulating external systems.
+* **Service Virtualization** — Simulating unavailable dependencies.
+* **Network Simulation** — Reproducing network conditions.
+* **Geo Testing** — Testing location-dependent behavior.
+* **Proxy Testing** — Testing through controlled network proxies.
+* **Chaos Testing** — Testing under failure conditions.
+* **Fault Injection** — Intentionally introducing failures.
+* **Bug Discovery** — Finding defects.
+* **Bug Reporting** — Recording defects.
+* **Bug Triage** — Prioritizing and categorizing defects.
+* **Bug Deduplication** — Detecting duplicate reports.
+* **Bug Reproduction** — Reproducing reported defects.
+* **Severity Classification** — Ranking defect impact.
+* **Priority Classification** — Ranking remediation urgency.
+* **Evidence Collection** — Capturing proof of defects.
+* **Screenshot Capture** — Capturing visual evidence.
+* **Video Capture** — Recording testing sessions.
+* **Console Log Capture** — Capturing browser/device logs.
+* **Network Log Capture** — Capturing network activity.
+* **Crash Reporting** — Recording application crashes.
+* **Session Recording** — Recording user-testing sessions.
+* **Test Artifact Management** — Managing screenshots, logs, videos, and reports.
+* **Test Reporting** — Producing test results.
+* **Test Analytics** — Analyzing testing performance.
+* **Test Coverage** — Measuring testing scope.
+* **Code Coverage** — Measuring executed code.
+* **Device Coverage** — Measuring device combinations tested.
+* **Browser Coverage** — Measuring browser combinations.
+* **Geographic Coverage** — Measuring geographical coverage.
+* **Demographic Coverage** — Measuring participant diversity.
+* **Risk-Based Testing** — Prioritizing high-risk areas.
+* **Release Readiness** — Determining whether software is ready to ship.
+* **Quality Gates** — Automated release-quality thresholds.
+* **Continuous Testing** — Testing continuously throughout development.
+* **Shift-Left Testing** — Moving testing earlier in development.
+* **Shift-Right Testing** — Testing in production-like environments.
+* **CI Testing** — Testing integrated with continuous integration.
+* **CD Testing** — Testing integrated with continuous delivery.
+* **TestOps** — Operational management of testing infrastructure.
+* **Quality Engineering** — Engineering-focused approach to software quality.
+* **Quality Intelligence** — Analytics-driven quality management.
+* **Defect Intelligence** — Analytics around defects and failures.
+* **Test Intelligence** — Data-driven testing optimization.
+* **AI Test Generation** — Generating tests with AI.
+* **AI Test Maintenance** — Automatically maintaining tests.
+* **AI Test Triage** — AI-assisted defect classification.
+* **AI Bug Deduplication** — AI-assisted duplicate detection.
+* **AI Failure Analysis** — Automated analysis of failed tests.
+* **Self-Healing Tests** — Automatically adapting tests to UI changes.
+* **Autonomous Testing** — AI-driven test execution and planning.
+* **Agentic Testing** — Autonomous agents performing testing tasks.
+* **Human-AI Testing** — Combining human testers and AI.
+* **Crowd + Automation** — Combining human crowdtesting with automated testing.
+* **Tester-Generated Tests** — Tests created by distributed testers.
+* **Real-World Scenario Testing** — Testing actual customer conditions.
+* **Edge-Case Testing** — Finding unusual or uncommon defects.
+* **Adversarial Testing** — Intentionally trying to break software.
+* **Red-Team Testing** — Adversarial testing by specialized testers.
+* **Scenario Testing** — Testing complete scenarios.
+* **Persona Testing** — Testing from defined user perspectives.
+* **Journey Testing** — Testing complete customer journeys.
+* **Localization Crowdsourcing** — Using local testers to validate localized products.
+* **Accessibility Crowdsourcing** — Using users with disabilities for accessibility validation.
+* **Global Beta Testing** — Running beta programs across countries.
+* **Closed Beta** — Restricted beta testing.
+* **Open Beta** — Public beta testing.
+* **Private Beta** — Invitation-only testing.
+* **Community Testing** — Testing through a user community.
+* **Early Access Testing** — Testing products with early users.
+* **Feedback Management** — Managing user feedback.
+* **Feedback Aggregation** — Combining feedback from multiple participants.
+* **Sentiment Analysis** — Analyzing qualitative feedback.
+* **UX Analytics** — Measuring user experience.
+* **Session Analytics** — Analyzing testing sessions.
+* **Participant Analytics** — Measuring participant behavior.
+* **Tester Quality Scoring** — Ranking tester reliability.
+* **Tester Fraud Detection** — Detecting low-quality or fraudulent testing.
+* **Submission Quality Control** — Validating tester submissions.
+* **Crowd Quality Assurance** — Maintaining quality across distributed testers.
+* **Test Result Verification** — Validating test submissions.
+* **Independent Verification** — Having multiple testers verify findings.
+* **Consensus Testing** — Comparing results across testers.
+* **Reproducibility Scoring** — Measuring whether defects can be reproduced.
+* **Crowd Consensus** — Aggregating distributed tester observations.
+* **Test Incentive Design** — Designing rewards for high-quality testing.
+* **Gamified Testing** — Using gamification to motivate testers.
+* **Tester Reputation Systems** — Building long-term tester quality profiles.
+* **Crowd Matching Algorithms** — Matching testers with appropriate projects.
+* **Dynamic Tester Allocation** — Dynamically assigning testers.
+* **Follow-the-Sun Testing** — Continuous testing across time zones.
+* **24/7 Testing** — Continuous global testing.
+* **On-Demand Testing** — Rapidly launching test campaigns.
+* **Burst Testing** — Scaling tester capacity temporarily.
+* **Elastic QA** — Dynamically scaling QA resources.
+* **Testing-as-a-Service** — Outsourced testing delivered as a service.
+* **QA Marketplace** — Marketplace for testing services.
+* **Testing Workforce Platform** — Platform for managing distributed testers.
+* **Tester Workforce Management** — Managing external testing resources.
+* **Crowd Workforce Management** — Managing large distributed testing communities.
+* **Tester Identity Verification** — Verifying tester identities.
+* **Tester Skill Verification** — Verifying tester capabilities.
+* **Tester Certification** — Formal tester qualification.
+* **Tester Onboarding** — Bringing testers into a platform.
+* **Tester Training** — Educating testers on products and test methodologies.
+* **Tester Knowledge Management** — Maintaining tester knowledge.
+* **Tester Community Management** — Managing the tester community.
+* **Tester Communication** — Communicating with distributed testers.
+* **Tester Support** — Supporting testers during campaigns.
+* **Crowd Governance** — Establishing rules and controls for crowdtesting.
+* **Crowd Moderation** — Managing tester behavior and submissions.
+* **Crowd Privacy** — Protecting tester and customer information.
+* **Secure Crowdtesting** — Protecting software and data exposed to external testers.
+* **Confidential Testing** — Testing under confidentiality restrictions.
+* **NDA-Based Testing** — Using contractual confidentiality controls.
+* **Sandbox Testing** — Providing isolated testing environments.
+* **Test Environment Isolation** — Preventing testers from accessing unrelated systems.
+* **Credential Isolation** — Protecting test credentials.
+* **Synthetic Test Accounts** — Using non-production accounts.
+* **Production-Safe Testing** — Preventing testing from damaging production systems.
+* **Test Access Control** — Controlling tester access.
+* **Role-Based Testing Access** — Restricting tester capabilities.
+* **Audit Trails** — Recording testing activities.
+* **Testing Compliance** — Meeting regulatory requirements.
+* **Data Residency** — Controlling where testing data is stored.
+* **Privacy-Preserving Testing** — Protecting personal data during testing.
+* **GDPR Testing** — Testing privacy and data-protection requirements.
+* **Accessibility Compliance Testing** — Validating accessibility standards.
+* **PCI Testing** — Testing payment environments.
+* **SOC 2 Testing Controls** — Supporting controlled testing workflows.
+* **Enterprise Crowdtesting** — Enterprise-grade distributed testing.
+* **Crowdtesting APIs** — Programmatic campaign management.
+* **Crowdtesting Webhooks** — Event-driven integrations.
+* **Jira Integration** — Connecting testing to issue management.
+* **GitHub Integration** — Connecting testing to development workflows.
+* **GitLab Integration** — Connecting testing to DevOps workflows.
+* **Slack Integration** — Sending testing alerts.
+* **CI/CD Integration** — Connecting crowdtesting to software delivery.
+* **Test Automation Integration** — Combining crowd and automation.
+* **Hybrid QA** — Human plus automated quality assurance.
+* **Continuous Quality** — Continuous measurement of software quality.
+* **Release Quality Intelligence** — Data-driven release decisions.
+* **Quality Engineering Platform** — Unified quality engineering infrastructure.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow the existing format).
+3. Include: name, official link or GitHub repository, 1–2 sentence description, and whether it is SaaS/hosted or open-source.
+4. Prefer active projects with meaningful documentation and recent development activity.
+5. For open-source projects, accurately identify the primary capability — test management, automation, device farms, reporting, bug tracking, distributed execution, or user research.
+6. Do not label general-purpose testing infrastructure as a complete crowdtesting marketplace.
+7. Clearly distinguish **OSI-approved open source**, **source-available**, **open-core**, and **commercial hosted** projects.
+8. Verify the project's current license before adding it.
+9. Submit a PR with a short explanation.
 
 Star the repo if you find it useful!
 
-Disclaimer
+## Disclaimer
 
-This is a community-curated list — not exhaustive and not an endorsement.
+* This is a **community-curated** list — not exhaustive and not an endorsement.
+* Commercial crowdtesting platforms generally provide proprietary tester communities, recruitment, vetting, project management, payments, test orchestration, quality control, and customer support in addition to software.
+* The open-source ecosystem is much stronger in **testing infrastructure** than in complete crowdtesting marketplaces.
+* Open-source testing tools do not automatically provide a global network of qualified human testers.
+* Source-available projects should not be represented as OSI-approved open source.
+* Always verify the current license, project activity, security posture, and self-hosting requirements before adoption.
+* Testing production systems, customer data, payment systems, or proprietary applications with external testers requires appropriate authorization and security controls.
+* Test credentials, personal information, proprietary source code, and customer data should be isolated and protected.
+* Crowdtesting programs should use appropriate NDAs, access controls, sandbox environments, privacy controls, and data-retention policies.
+* Human tester results can contain subjective opinions or inconsistent findings. Important defects should be reproduced and independently validated.
+* Self-hosted open-source testing infrastructure requires appropriate security hardening, monitoring, backups, patching, and maintenance.
 
-Dark-web monitoring overlaps significantly with CTI, DRP, EASM, CAASM, breach monitoring, credential monitoring, brand protection, fraud intelligence, and threat intelligence.
 
-The open-source ecosystem for complete commercial-grade dark-web monitoring platforms is considerably smaller than the commercial ecosystem. Many open-source projects therefore provide individual collection, search, crawling, intelligence, graph, or correlation capabilities rather than a complete Constella/DarkOwl/Recorded Future equivalent.
+**Made for QA engineers, software testers, engineering teams, product managers, UX researchers, release managers, DevOps teams, mobile developers, web developers, and organizations building modern human-in-the-loop testing platforms.**
+Let's make software testing more **open, distributed, automated, real-world, and accessible to everyone**.
 
-Open-source, source-available, open-core, and hosted offerings are not equivalent. Always verify the current license and self-hosting terms before adoption.
-
-Dark-web and underground-source collection can involve legally and ethically sensitive material. Organizations should establish appropriate authorization, legal review, privacy controls, and operational-security procedures before collecting or processing such data.
-
-Do not access, purchase, redistribute, or interact with illicit content merely for monitoring purposes unless you have a lawful and authorized basis to do so.
-
-Dark-web crawlers and Tor-based collection systems can expose investigators and infrastructure to operational, technical, and legal risks.
-
-Collected intelligence may contain credentials, personal information, malware, or other dangerous material. Treat it as sensitive data and implement appropriate isolation, access controls, encryption, retention, and malware-handling procedures.
-
-Intelligence obtained from underground sources may be incomplete, outdated, manipulated, or incorrectly attributed. Validate important findings through multiple independent sources.
-
-Self-hosted open-source systems require appropriate security hardening, patching, monitoring, backups, and maintenance.
-
-Made for CISOs, threat-intelligence teams, SOC analysts, threat researchers, digital-risk teams, fraud teams, incident responders, OSINT investigators, security researchers, and developers building modern dark-web intelligence platforms.
-Let's make dark-web monitoring more open, transparent, interoperable, self-hostable, and intelligence-driven.
