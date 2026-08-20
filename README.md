@@ -31,92 +31,31 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Applause](https://www.applause.com/)**  
-  One of the largest managed crowdtesting platforms, connecting enterprises with a large global community of independent testers for functional, exploratory, mobile, localization, accessibility, payments, UX, and other testing. Applause states that its community includes more than 1.5 million independent experts and end users. 
-
-- **[Testlio](https://www.testlio.com/)**  
-  Managed crowdsourced testing platform combining a global vetted tester community with AI-powered orchestration, test-cycle management, QA workflows, and real-world device and market coverage. Testlio reports coverage across 600K+ devices, 150+ countries, and 100+ languages. 
-
-- **[UserTesting](https://www.usertesting.com/)**  
-  Human insight and user-testing platform allowing companies to recruit participants and collect feedback on websites, applications, prototypes, products, and digital experiences.
-
-- **[Ferpection](https://www.ferpection.com/)**  
-  UX and user-testing platform combining a community of testers with usability testing, qualitative feedback, and digital experience research.
-
-- **[Global App Testing](https://www.globalapptesting.com/)**  
-  Crowdsourced software testing platform providing professional testers and representative users across global markets, devices, languages, demographics, and real-world contexts. Its community includes more than 100,000 testing professionals. 
-
-- **[BetaTesting](https://betatesting.com/)**  
-  Beta-testing platform that helps companies recruit targeted participants to test products, applications, websites, and connected experiences before launch.
-
-- **[Ubertesters](https://ubertesters.com/)**  
-  Crowdsourced testing platform providing distributed QA testers, mobile/web testing, localization, usability testing, and managed testing services.
-
-- **[Digivante](https://www.digivante.com/)**  
-  Digital experience and crowdtesting platform combining human testing with automation for websites and applications. Digivante reports a globally distributed community covering 150+ countries and thousands of device configurations. 
-
-- **[Centercode](https://www.centercode.com/)**  
-  Product validation and beta-management platform for recruiting participants, managing beta programs, collecting feedback, tracking issues, and coordinating product testing.
-
-- **[Crowd4Test](https://www.crowd4test.com/)**  
-  Crowdsourced testing service connecting organizations with distributed testers for functional, usability, mobile, web, and other software testing activities.
-
-- **[Testbirds](https://www.testbirds.com/)**  
-  Crowdtesting and digital quality platform using a global community of testers for functional testing, usability testing, mobile testing, IoT testing, and UX research.
-
-- **[Digivante Crowdtesting](https://www.digivante.com/crowdtesting-community/)**  
-  Global crowdtesting community providing vetted testers across countries, devices, and time zones for large-scale website and application testing. 
-
-- **[uTest](https://www.utest.com/)**  
-  Global software testing community operated by Applause, connecting testers and digital experts with software testing projects across many device, OS, and geographic configurations.
-
-- **[Test IO](https://test.io/)**  
-  Crowdsourced software testing platform providing real-device testing and distributed QA services.
-
-- **[Testlio Enterprise](https://www.testlio.com/crowdsourced-testing)**  
-  Enterprise-focused crowdsourced testing service combining vetted testers, managed test cycles, integrations, and AI-assisted orchestration.
-
-- **[Userfeel](https://www.userfeel.com/)**  
-  Usability-testing platform providing access to testers for recorded user tests and qualitative UX research.
-
-- **[Userbrain](https://www.userbrain.com/)**  
-  Remote usability-testing service providing recurring user recordings and feedback on websites and digital products.
-
-- **[Userlytics](https://www.userlytics.com/)**  
-  User research and usability-testing platform supporting moderated and unmoderated research with recruited participants.
-
-- **[Lookback](https://lookback.com/)**  
-  User research platform for remote usability studies, interviews, moderated sessions, and participant feedback.
-
-- **[Maze](https://maze.co/)**  
-  Product discovery and research platform combining prototype testing, usability studies, surveys, interviews, and participant insights.
-
-- **[UserZoom](https://www.userzoom.com/)**  
-  Digital experience research platform providing usability testing, participant recruitment, surveys, interviews, and UX insights.
-
-- **[Loop11](https://www.loop11.com/)**  
-  Remote usability-testing and user-research platform for websites and digital products.
-
-- **[Trymata](https://trymata.com/)**  
-  User-testing and UX research platform providing recorded usability sessions and participant feedback.
-
-- **[PlaybookUX](https://www.playbookux.com/)**  
-  User research and usability-testing platform offering participant recruitment, interviews, moderated testing, and unmoderated studies.
-
-- **[Respondent](https://www.respondent.io/)**  
-  Research participant recruitment platform used for user research, interviews, product studies, and specialized testing populations.
-
-- **[User Interviews](https://www.userinterviews.com/)**  
-  Participant recruitment platform for UX research, product research, interviews, surveys, and testing programs.
-
-- **[Testbirds](https://www.testbirds.com/)**  
-  European crowdtesting and UX testing provider using a global tester community for real-world testing and digital-quality assurance.
-
-- **[Test IO](https://test.io/)**  
-  Crowdsourced testing platform focused on continuous testing with real users and devices.
-
-- **[Crowdtesting](https://www.crowdtesting.com/)**  
-  Crowd-based software quality testing model connecting organizations with distributed testing communities.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Applause](https://www.applause.com/)** | Managed enterprise crowdtesting platform connecting organizations with 1.5M+ vetted global testers for functional, exploratory, localization, accessibility, payments, and UX testing across real devices. | Starts at ~$5,000 per project / pilot engagement (annual enterprise contracts customized by testing cycles and device scope) | No free tier; provides guided scoping consultations and custom pilot demos upon request |
+| **[Testlio](https://www.testlio.com/)** | Managed crowdsourced QA platform combining AI orchestration, test run management, and coverage across 600K+ real devices in 150+ countries. | Starts at ~$10,000 per pilot engagement / annual LeoCore platform subscription + flexible Strategic Consumption Fund | No free tier; provides tailored product demonstrations and scoping assessments |
+| **[UserTesting](https://www.usertesting.com/)** (incl. **[UserZoom](https://www.userzoom.com/)**) | Video-first human insight platform for recruiting participants, running unmoderated/moderated usability studies, and gathering UX feedback on live apps and prototypes. | Starts at ~$15,000–$20,000/year for Advanced seat-based tier or test-based consumption packages | No permanent free tier; offers sales-assisted trial/pilot access with sample testing credits upon request |
+| **[Ferpection](https://www.ferpection.com/)** | UX research and crowd-based usability testing platform offering managed qualitative research, participant screening, and digital experience audits. | Starts at €2,500 (~$2,700) per research study / testing campaign | No free tier; offers a complimentary UX study consultation and methodology scoping session |
+| **[Global App Testing](https://www.globalapptesting.com/)** | Crowdsourced software QA platform offering on-demand exploratory, functional, and regression testing with 100K+ vetted testers across 190+ countries. | Starts at ~$10,000 per project engagement or annual subscription | No free tier; provides a complimentary QA audit and pilot test cycle assessment |
+| **[BetaTesting](https://betatesting.com/)** | Beta testing and participant recruitment platform for testing hardware, mobile apps, websites, and connected smart devices before launch. | Starts at $99/month (Starter plan, up to 50 testers; Pro at $199/month, Business at $399/month) | 14-day free trial on self-serve plans with access to project builder and testing tools |
+| **[Ubertesters](https://ubertesters.com/)** | Global crowdtesting provider delivering real-device manual, functional, localization, and usability testing across iOS and Android devices. | Starts at ~$5,000 per testing engagement or project cycle | No permanent free tier; offers free initial test consultations and sample QA audit demos |
+| **[Digivante](https://www.digivante.com/)** | Managed crowdtesting platform delivering rapid 24/7 exploratory, regression, accessibility, and functional testing across 150+ countries. | Starts at ~$5,000 per test cycle / audit package | No free tier; offers a complimentary digital performance and accessibility website audit |
+| **[Centercode](https://www.centercode.com/)** | Customer validation and beta test management software featuring automated tester engagement, feedback triaging, and KPI dashboards. | Free forever ($0/month); paid Pro tier starts at $2,000/month (Team tier at $4,000/month) | Free forever Starter plan allows up to 20 community members and 1 active project with core delta testing tools |
+| **[Crowd4Test](https://www.crowd4test.com/)** | Crowdsourced software testing platform providing on-demand functional, usability, mobile app, and freelance QA specialist services. | Starts at $49/month (Private tester management) or $25/hour per freelance tester | 14-day free trial for the private tester management workspace |
+| **[Testbirds](https://www.testbirds.com/)** | European crowdtesting provider with 1M+ testers for functional, usability, IoT, and bug-bounty testing across real device configurations. | Starts at €28 (~$30) per BirdCoin credit; self-service tests start from ~€500 (~$540) | No permanent free plan; offers proof-of-concept trials with sample BirdCoin test credits |
+| **[uTest](https://www.utest.com/)** | Global freelance software testing community powered by Applause, connecting testers with paid crowdtesting and bug bounty cycles. | 100% Free for testers; client projects contract via Applause starting at ~$5,000+ per engagement | Free forever for individual testers with unlimited access to training via uTest Academy and project invitations |
+| **[Test IO](https://test.io/)** | EPAM-backed crowdtesting platform offering continuous QA, real-device regression testing, and rapid bug reproduction. | Starts at ~$2,000/month or ~$20,000/year for enterprise testing cycles | No permanent free tier; provides guided platform demos and scoping pilot cycles upon request |
+| **[Userfeel](https://www.userfeel.com/)** | Usability testing tool providing unmoderated and moderated testing with screener questions, recorded screen/voice sessions, and highlight reels. | Starts at $60 per test (Userfeel tester panel) or $3 per test (bring your own testers) | Pay-as-you-go with no subscription required; offers 1 free sample usability test credit upon demo request |
+| **[Userbrain](https://www.userbrain.com/)** | Remote user testing platform providing fast video recordings and AI-generated insights of real people testing websites and prototypes. | Starts at $99/month (billed annually) or $45 per test credit (pay-as-you-go) | Free forever plan allows up to 5 user test sessions/month using your own testers; free trial includes 2 tester credits |
+| **[Userlytics](https://www.userlytics.com/)** | User research suite supporting moderated/unmoderated usability testing, tree testing, card sorting, and automated AI analysis. | Starts at $49 per session (Pay-as-you-go) or $3,500/year (Custom Enterprise) | No permanent free tier; offers customized pilot trials with 1–2 complimentary sample sessions on request |
+| **[Lookback](https://lookback.com/)** | User research platform enabling live stakeholder observation, remote moderated interviews, and video highlight reels. | Starts at $25/month (Freelance plan, billed annually at $300/year) or $49/session | 60-day free trial with up to 5 research sessions and unlimited preview test sessions (no credit card required) |
+| **[Maze](https://maze.co/)** | Continuous product discovery platform with prototype testing, tree testing, card sorting, and automated quantitative reports. | Free forever ($0/month); paid Starter plan starts at $99/month (billed annually) | Free forever plan includes 1 active study at a time, up to 300 responses/year, and 5 team seats |
+| **[Loop11](https://www.loop11.com/)** | Remote usability testing and UX analytics platform offering quantitative metrics, clickstreams, task analysis, and session replays. | Starts at $199/month (Rapid Insights plan) | 14-day free trial allowing up to 3 full-scale testing projects with Enterprise feature access (no credit card required) |
+| **[Trymata](https://trymata.com/)** | Usability testing and product analytics suite combining user video recordings, wireframe testing, and UX diagnostic scores. | Starts at $99/month (Team plan, billed annually) | 14-day free trial with full workspace access and sample test generation (no credit card required) |
+| **[PlaybookUX](https://www.playbookux.com/)** | AI-powered user research platform for moderated interviews, unmoderated usability studies, card sorting, and tree testing. | Starts at $249/month (Grow plan) or $59 per unmoderated tester session (pay-as-you-go) | 7-day free trial with access to the Grow workspace features (no credit card required) |
+| **[Respondent](https://www.respondent.io/)** | High-precision B2B and B2C participant recruitment marketplace for user interviews, focus groups, and usability surveys. | Starts at $40 per participant session (or $34/session with bulk volume credits) | Free account setup to post projects and screen candidates; pay per completed participant session |
+| **[User Interviews](https://www.userinterviews.com/)** | Participant recruitment and panel management platform (Recruit & Research Hub) with access to over 5 million vetted research candidates. | Starts at $49 per completed recruit session; Research CRM plans start at $175/month | Free account creation to browse the participant database; pay-as-you-go with no recurring subscription required |
 
 ## Open-Source GitHub Projects
 
