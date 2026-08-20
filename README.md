@@ -761,6 +761,7 @@ Star the repo if you find it useful!
 * Human tester results can contain subjective opinions or inconsistent findings. Important defects should be reproduced and independently validated.
 * Self-hosted open-source testing infrastructure requires appropriate security hardening, monitoring, backups, patching, and maintenance.
 
+---
 
 **Made for QA engineers, software testers, engineering teams, product managers, UX researchers, release managers, DevOps teams, mobile developers, web developers, and organizations building modern human-in-the-loop testing platforms.**
 Let's make software testing more **open, distributed, automated, real-world, and accessible to everyone**.
