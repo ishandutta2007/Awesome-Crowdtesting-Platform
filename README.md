@@ -1,707 +1,364 @@
-# Awesome-Crowdtesting-Platform
+<div align="center">
 
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Crowdtesting-Platform/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Crowdtesting-Platform?style=for-the-badge&logo=github&color=gold" alt="GitHub Stars"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-Crowdtesting-Platform/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Crowdtesting-Platform?style=for-the-badge&color=teal" alt="GitHub Forks"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-Crowdtesting-Platform/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge&logo=git" alt="PRs Welcome"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-Crowdtesting-Platform/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Crowdtesting-Platform?style=for-the-badge&color=blue" alt="License"/></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
-## Top Crowdtesting Platforms Ecosystem
+<br/><br/>
 
-**Curated List of SaaS/Hosted Platforms & Open-Source GitHub Projects**  
-*Focused on Crowdsourced Software Testing, Real-World QA, Mobile & Web Testing, Usability Testing, Localization, Accessibility, Device Coverage & Human-in-the-Loop Quality Assurance*  
-**Last updated: August 2026**
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Crowdtesting Platform Banner" width="100%" />
+</p>
 
-This repository tracks notable **SaaS/hosted platforms** and **open-source projects** for **Crowdtesting Platforms**. These platforms use distributed communities of professional testers, end users, QA specialists, and domain experts to test software across real devices, browsers, operating systems, geographies, languages, networks, payment methods, and real-world usage conditions.
+# 🌐 Awesome Crowdtesting Platform 🚀
 
-**Examples** include Applause, Testlio, UserTesting, Ferpection, Global App Testing, BetaTesting, Ubertesters, Digivante, Centercode, and Crowd4Test.
+**The Definitive Curated Hub of Enterprise SaaS Crowdtesting Platforms, Open-Source QA Tools, Real-Device Farms & Human-in-the-Loop Quality Assurance Stacks**
 
-Crowdtesting overlaps heavily with **Software Testing, QA-as-a-Service, Manual Testing, Exploratory Testing, Mobile Testing, Browser Testing, Usability Testing, User Research, Beta Testing, Localization Testing, Accessibility Testing, Payments Testing, Device Testing, Test Automation, Bug Bounty Programs, and Human-in-the-Loop AI Evaluation**.
+*Targeting Crowdsourced Software Testing, Real-World Exploratory QA, Cross-Browser & Mobile Testing, Usability Research, Localization, Accessibility, Device Farms, Test Automation & AI Quality Engineering.*
 
-**Open-source emphasis**: This repository is heavily expanded with open-source projects that can provide the building blocks for self-hosted crowdtesting systems — including test management, test execution, device farms, browser automation, mobile automation, remote device control, bug tracking, test reporting, CI/CD integration, and distributed test execution.
-
-There is an important distinction between **crowdtesting platforms** and **open-source testing infrastructure**. Commercial platforms such as Applause and Testlio provide the tester community, recruitment, vetting, project management, test orchestration, payments, triage, and customer-facing workflow. Open-source projects generally provide the technical infrastructure needed to build a similar system, but do not provide a ready-made global tester marketplace.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites or GitHub repositories.
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [Additional Strong Open-Source Options](#additional-strong-open-source-options)
-- [Open-Source Crowdtesting Stack](#open-source-crowdtesting-stack)
-- [Important Crowdtesting Concepts](#important-crowdtesting-concepts)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-| Platform | Description | Pricing (Starting Tier) | Free Tier / Free Trial Limits |
-| :--- | :--- | :--- | :--- |
-| **[Applause](https://www.applause.com/)** | Managed enterprise crowdtesting platform connecting organizations with 1.5M+ vetted global testers for functional, exploratory, localization, accessibility, payments, and UX testing across real devices. | Starts at ~$5,000 per project / pilot engagement (annual enterprise contracts customized by testing cycles and device scope) | No free tier; provides guided scoping consultations and custom pilot demos upon request |
-| **[Testlio](https://www.testlio.com/)** | Managed crowdsourced QA platform combining AI orchestration, test run management, and coverage across 600K+ real devices in 150+ countries. | Starts at ~$10,000 per pilot engagement / annual LeoCore platform subscription + flexible Strategic Consumption Fund | No free tier; provides tailored product demonstrations and scoping assessments |
-| **[UserTesting](https://www.usertesting.com/)** (incl. **[UserZoom](https://www.userzoom.com/)**) | Video-first human insight platform for recruiting participants, running unmoderated/moderated usability studies, and gathering UX feedback on live apps and prototypes. | Starts at ~$15,000–$20,000/year for Advanced seat-based tier or test-based consumption packages | No permanent free tier; offers sales-assisted trial/pilot access with sample testing credits upon request |
-| **[Ferpection](https://www.ferpection.com/)** | UX research and crowd-based usability testing platform offering managed qualitative research, participant screening, and digital experience audits. | Starts at €2,500 (~$2,700) per research study / testing campaign | No free tier; offers a complimentary UX study consultation and methodology scoping session |
-| **[Global App Testing](https://www.globalapptesting.com/)** | Crowdsourced software QA platform offering on-demand exploratory, functional, and regression testing with 100K+ vetted testers across 190+ countries. | Starts at ~$10,000 per project engagement or annual subscription | No free tier; provides a complimentary QA audit and pilot test cycle assessment |
-| **[BetaTesting](https://betatesting.com/)** | Beta testing and participant recruitment platform for testing hardware, mobile apps, websites, and connected smart devices before launch. | Starts at $99/month (Starter plan, up to 50 testers; Pro at $199/month, Business at $399/month) | 14-day free trial on self-serve plans with access to project builder and testing tools |
-| **[Ubertesters](https://ubertesters.com/)** | Global crowdtesting provider delivering real-device manual, functional, localization, and usability testing across iOS and Android devices. | Starts at ~$5,000 per testing engagement or project cycle | No permanent free tier; offers free initial test consultations and sample QA audit demos |
-| **[Digivante](https://www.digivante.com/)** | Managed crowdtesting platform delivering rapid 24/7 exploratory, regression, accessibility, and functional testing across 150+ countries. | Starts at ~$5,000 per test cycle / audit package | No free tier; offers a complimentary digital performance and accessibility website audit |
-| **[Centercode](https://www.centercode.com/)** | Customer validation and beta test management software featuring automated tester engagement, feedback triaging, and KPI dashboards. | Free forever ($0/month); paid Pro tier starts at $2,000/month (Team tier at $4,000/month) | Free forever Starter plan allows up to 20 community members and 1 active project with core delta testing tools |
-| **[Crowd4Test](https://www.crowd4test.com/)** | Crowdsourced software testing platform providing on-demand functional, usability, mobile app, and freelance QA specialist services. | Starts at $49/month (Private tester management) or $25/hour per freelance tester | 14-day free trial for the private tester management workspace |
-| **[Testbirds](https://www.testbirds.com/)** | European crowdtesting provider with 1M+ testers for functional, usability, IoT, and bug-bounty testing across real device configurations. | Starts at €28 (~$30) per BirdCoin credit; self-service tests start from ~€500 (~$540) | No permanent free plan; offers proof-of-concept trials with sample BirdCoin test credits |
-| **[uTest](https://www.utest.com/)** | Global freelance software testing community powered by Applause, connecting testers with paid crowdtesting and bug bounty cycles. | 100% Free for testers; client projects contract via Applause starting at ~$5,000+ per engagement | Free forever for individual testers with unlimited access to training via uTest Academy and project invitations |
-| **[Test IO](https://test.io/)** | EPAM-backed crowdtesting platform offering continuous QA, real-device regression testing, and rapid bug reproduction. | Starts at ~$2,000/month or ~$20,000/year for enterprise testing cycles | No permanent free tier; provides guided platform demos and scoping pilot cycles upon request |
-| **[Userfeel](https://www.userfeel.com/)** | Usability testing tool providing unmoderated and moderated testing with screener questions, recorded screen/voice sessions, and highlight reels. | Starts at $60 per test (Userfeel tester panel) or $3 per test (bring your own testers) | Pay-as-you-go with no subscription required; offers 1 free sample usability test credit upon demo request |
-| **[Userbrain](https://www.userbrain.com/)** | Remote user testing platform providing fast video recordings and AI-generated insights of real people testing websites and prototypes. | Starts at $99/month (billed annually) or $45 per test credit (pay-as-you-go) | Free forever plan allows up to 5 user test sessions/month using your own testers; free trial includes 2 tester credits |
-| **[Userlytics](https://www.userlytics.com/)** | User research suite supporting moderated/unmoderated usability testing, tree testing, card sorting, and automated AI analysis. | Starts at $49 per session (Pay-as-you-go) or $3,500/year (Custom Enterprise) | No permanent free tier; offers customized pilot trials with 1–2 complimentary sample sessions on request |
-| **[Lookback](https://lookback.com/)** | User research platform enabling live stakeholder observation, remote moderated interviews, and video highlight reels. | Starts at $25/month (Freelance plan, billed annually at $300/year) or $49/session | 60-day free trial with up to 5 research sessions and unlimited preview test sessions (no credit card required) |
-| **[Maze](https://maze.co/)** | Continuous product discovery platform with prototype testing, tree testing, card sorting, and automated quantitative reports. | Free forever ($0/month); paid Starter plan starts at $99/month (billed annually) | Free forever plan includes 1 active study at a time, up to 300 responses/year, and 5 team seats |
-| **[Loop11](https://www.loop11.com/)** | Remote usability testing and UX analytics platform offering quantitative metrics, clickstreams, task analysis, and session replays. | Starts at $199/month (Rapid Insights plan) | 14-day free trial allowing up to 3 full-scale testing projects with Enterprise feature access (no credit card required) |
-| **[Trymata](https://trymata.com/)** | Usability testing and product analytics suite combining user video recordings, wireframe testing, and UX diagnostic scores. | Starts at $99/month (Team plan, billed annually) | 14-day free trial with full workspace access and sample test generation (no credit card required) |
-| **[PlaybookUX](https://www.playbookux.com/)** | AI-powered user research platform for moderated interviews, unmoderated usability studies, card sorting, and tree testing. | Starts at $249/month (Grow plan) or $59 per unmoderated tester session (pay-as-you-go) | 7-day free trial with access to the Grow workspace features (no credit card required) |
-| **[Respondent](https://www.respondent.io/)** | High-precision B2B and B2C participant recruitment marketplace for user interviews, focus groups, and usability surveys. | Starts at $40 per participant session (or $34/session with bulk volume credits) | Free account setup to post projects and screen candidates; pay per completed participant session |
-| **[User Interviews](https://www.userinterviews.com/)** | Participant recruitment and panel management platform (Recruit & Research Hub) with access to over 5 million vetted research candidates. | Starts at $49 per completed recruit session; Research CRM plans start at $175/month | Free account creation to browse the participant database; pay-as-you-go with no recurring subscription required |
-
-## Open-Source GitHub Projects
-
-> **Important:** There are relatively few true open-source equivalents to Applause/Testlio because their core competitive advantage is the **managed global tester network**, not merely the software platform. The projects below are therefore best understood as open-source building blocks for creating a self-hosted crowdtesting platform.
-
-- **[OpenTMI](https://github.com/OpenTMI/opentmi)**  
-  Open-source Test Management Infrastructure for IoT and embedded systems. It stores software builds, test cases, test results, devices, logs, and test-related resources, making it particularly useful for distributed device-testing environments. 
-
-- **[OpenTest](https://github.com/mcdcorp/opentest)**  
-  Open-source functional test automation framework for web applications, mobile applications, and APIs. It supports distributed actors that can execute tests across different machines and networks. 
-
-- **[GADS](https://github.com/shamanec/GADS)**  
-  Self-hosted open-source device farm for remote control and Appium test execution across iOS, Android, and selected smart-TV platforms. Useful for building an internal real-device testing layer. 
-
-- **[Appium](https://github.com/appium/appium)**  
-  Open-source cross-platform automation ecosystem for testing native, hybrid, and mobile web applications on iOS, Android, and other platforms.
-
-- **[Selenium](https://github.com/SeleniumHQ/selenium)**  
-  Open-source browser automation framework and one of the foundational technologies for distributed web testing.
-
-- **[Playwright](https://github.com/microsoft/playwright)**  
-  Open-source end-to-end browser automation framework supporting Chromium, Firefox, and WebKit with parallel and cross-browser execution.
-
-- **[Cypress](https://github.com/cypress-io/cypress)**  
-  Open-source end-to-end web testing framework with browser-based execution, debugging, and CI integration.
-
-- **[WebdriverIO](https://github.com/webdriverio/webdriverio)**  
-  Open-source browser and mobile automation framework built around WebDriver and Appium.
-
-- **[TestCafe](https://github.com/DevExpress/testcafe)**  
-  Open-source end-to-end web testing framework designed for browser automation.
-
-- **[Robot Framework](https://github.com/robotframework/robotframework)**  
-  Open-source automation framework supporting acceptance testing, acceptance test-driven development, and robotic process automation.
-
-- **[Robot Framework Browser](https://github.com/MarketSquare/robotframework-browser)**  
-  Robot Framework library built on Playwright for modern browser automation and end-to-end testing.
-
-- **[pytest](https://github.com/pytest-dev/pytest)**  
-  Popular open-source Python testing framework that can serve as the execution engine for distributed automated testing infrastructure.
-
-- **[JUnit](https://github.com/junit-team/junit5)**  
-  Open-source Java testing framework widely used in CI/CD and automated test execution.
-
-- **[TestNG](https://github.com/testng-team/testng)**  
-  Open-source Java testing framework supporting parallel execution and advanced test configuration.
-
-- **[k6](https://github.com/grafana/k6)**  
-  Open-source performance and load-testing tool suitable for distributed testing pipelines.
-
-- **[JMeter](https://github.com/apache/jmeter)**  
-  Apache open-source load and performance testing framework supporting distributed test execution.
-
-- **[Locust](https://github.com/locustio/locust)**  
-  Open-source Python-based load-testing framework capable of distributed execution.
-
-- **[Gatling](https://github.com/gatling/gatling)**  
-  Open-source load and performance-testing framework designed for high-scale automated testing.
-
-- **[TestLink](https://github.com/TestLinkOpenSourceTRMS/testlink-code)**  
-  Open-source test management system for organizing test cases, test plans, executions, requirements, and results.
-
-- **[Kiwi TCMS](https://github.com/kiwitcms/Kiwi)**  
-  Open-source test management system for organizing test cases, test plans, test runs, environments, and execution results.
-
-- **[QA Studio](https://qastudio.dev/)**  
-  Open-source, self-hostable test-management platform designed for modern QA teams, with test management, API capabilities, and CI-oriented workflows. 
-
-- **[Testrium](https://testrium.github.io/testrium/)**  
-  Open-source self-hosted test-management system providing test cases, execution tracking, Jira integration, reporting, and Docker-based deployment. 
-
-- **[ThoroTest](https://github.com/ecamuto/thorotest)**  
-  Self-hosted test-management platform combining manual and automated test results, requirements traceability, CI integration, and test-as-code workflows. Note that its current license is source-available rather than OSI-approved open source. 
-
-- **[Allure Report](https://github.com/allure-framework/allure2)**  
-  Open-source test reporting framework that generates detailed reports from automated test execution.
-
-- **[ReportPortal](https://github.com/reportportal/reportportal)**  
-  Open-source test automation reporting and analytics platform with integrations for distributed testing and CI/CD environments.
-
-- **[BrowserStack Automate integrations](https://github.com/BrowserStack)**  
-  Community and integration tooling around browser/device testing workflows. The BrowserStack service itself is hosted and proprietary.
-
-- **[Selenoid](https://github.com/aerokube/selenoid)**  
-  Open-source Selenium-compatible browser automation server optimized for lightweight containerized parallel execution.
-
-- **[Moon](https://github.com/aerokube/moon)**  
-  Kubernetes-oriented browser automation infrastructure for large-scale Selenium and Playwright execution.
-
-- **[Zalenium](https://github.com/zalando/zalenium)**  
-  Open-source Selenium grid extension supporting scalable browser test execution and containerized environments.
-
-- **[Selenium Grid](https://github.com/SeleniumHQ/selenium)**  
-  Distributed browser-testing infrastructure for executing tests across multiple machines, browsers, and operating systems.
-
-- **[Appium Inspector](https://github.com/appium/appium-inspector)**  
-  Open-source graphical interface for inspecting mobile applications and creating/debugging Appium automation workflows.
-
-- **[Maestro](https://github.com/mobile-dev-inc/maestro)**  
-  Open-source mobile UI testing framework supporting Android and iOS automation.
-
-- **[Detox](https://github.com/wix/Detox)**  
-  Gray-box end-to-end testing framework for React Native applications.
-
-- **[Espresso](https://github.com/android/android-test)**  
-  Android testing framework for UI and application testing.
-
-- **[XCTest](https://github.com/apple/swift-corelibs-xctest)**  
-  Open-source Swift testing components that can support automated Apple-platform testing workflows.
-
-## Additional Strong Open-Source Options
-
-The following projects are not complete crowdtesting platforms, but are useful components for building a self-hosted system.
-
-### Test Management
-
-- **[OpenTMI](https://github.com/OpenTMI/opentmi)** — Test management infrastructure with strong device/build/test-result relationships.
-- **[TestLink](https://github.com/TestLinkOpenSourceTRMS/testlink-code)** — Open-source test case and test-plan management.
-- **[Kiwi TCMS](https://github.com/kiwitcms/Kiwi)** — Test case and test-run management.
-- **[QA Studio](https://qastudio.dev/)** — Modern open-source test management.
-- **[Testrium](https://testrium.github.io/testrium/)** — Self-hosted test-case management and execution.
-- **[ReportPortal](https://github.com/reportportal/reportportal)** — Test-result analysis and reporting.
-- **[Allure](https://github.com/allure-framework/allure2)** — Test reporting.
-
-### Browser Testing
-
-- **[Selenium](https://github.com/SeleniumHQ/selenium)** — Distributed browser automation.
-- **[Playwright](https://github.com/microsoft/playwright)** — Modern cross-browser automation.
-- **[Cypress](https://github.com/cypress-io/cypress)** — End-to-end browser testing.
-- **[WebdriverIO](https://github.com/webdriverio/webdriverio)** — WebDriver/Appium automation.
-- **[TestCafe](https://github.com/DevExpress/testcafe)** — Browser automation.
-- **[Selenoid](https://github.com/aerokube/selenoid)** — Containerized Selenium execution.
-- **[Selenium Grid](https://github.com/SeleniumHQ/selenium)** — Distributed browser execution.
-- **[Robot Framework](https://github.com/robotframework/robotframework)** — Keyword-driven automation.
-
-### Mobile & Real-Device Testing
-
-- **[Appium](https://github.com/appium/appium)** — Cross-platform mobile automation.
-- **[GADS](https://github.com/shamanec/GADS)** — Self-hosted mobile/device farm.
-- **[Maestro](https://github.com/mobile-dev-inc/maestro)** — Mobile UI testing.
-- **[Detox](https://github.com/wix/Detox)** — React Native end-to-end testing.
-- **[Appium Inspector](https://github.com/appium/appium-inspector)** — Mobile application inspection.
-- **[Android Test](https://github.com/android/android-test)** — Android testing infrastructure.
-- **[OpenTMI](https://github.com/OpenTMI/opentmi)** — Device/build/test management.
-
-### Distributed Test Execution
-
-- **[Selenium Grid](https://github.com/SeleniumHQ/selenium)** — Distributed browser execution.
-- **[Selenoid](https://github.com/aerokube/selenoid)** — Containerized browser execution.
-- **[OpenTest](https://github.com/mcdcorp/opentest)** — Distributed test actors and execution.
-- **[pytest-xdist](https://github.com/pytest-dev/pytest-xdist)** — Distributed Python test execution.
-- **[JMeter](https://github.com/apache/jmeter)** — Distributed load testing.
-- **[Locust](https://github.com/locustio/locust)** — Distributed performance testing.
-- **[Gatling](https://github.com/gatling/gatling)** — High-scale performance testing.
-
-### CI/CD Integration
-
-- **[Jenkins](https://github.com/jenkinsci/jenkins)** — Open-source CI/CD automation.
-- **[GitLab](https://github.com/gitlabhq/gitlabhq)** — DevOps and CI/CD platform with test integration.
-- **[Tekton](https://github.com/tektoncd/pipeline)** — Kubernetes-native CI/CD pipelines.
-- **[Argo Workflows](https://github.com/argoproj/argo-workflows)** — Kubernetes workflow engine useful for distributed test execution.
-- **[GitHub Actions](https://github.com/features/actions)** — Hosted CI/CD automation with extensive testing integrations.
-
-### Bug Tracking & Issue Management
-
-- **[MantisBT](https://github.com/mantisbt/mantisbt)** — Open-source bug tracking system.
-- **[Redmine](https://github.com/redmine/redmine)** — Open-source project and issue-management platform.
-- **[Plane](https://github.com/makeplane/plane)** — Open-source project-management and issue-tracking platform.
-- **[OpenProject](https://github.com/opf/openproject)** — Open-source project-management platform.
-- **[Taiga](https://github.com/taigaio/taiga-back)** — Open-source agile project management.
-
-### Remote Device & Infrastructure Management
-
-- **[GADS](https://github.com/shamanec/GADS)** — Self-hosted real-device farm.
-- **[Selenium Grid](https://github.com/SeleniumHQ/selenium)** — Distributed browser infrastructure.
-- **[Selenoid](https://github.com/aerokube/selenoid)** — Containerized browser infrastructure.
-- **[OpenTMI](https://github.com/OpenTMI/opentmi)** — Test/device/build relationships.
-- **[OpenTest](https://github.com/mcdcorp/opentest)** — Distributed test actors.
-
-### User Research & Feedback Infrastructure
-
-There are fewer mature open-source equivalents to UserTesting and UserZoom because participant recruitment and panel management are generally commercial services.
-
-Useful open-source building blocks include:
-
-- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** — Self-hosted surveys and participant feedback.
-- **[Formbricks](https://github.com/formbricks/formbricks)** — Open-source feedback and survey infrastructure.
-- **[Typebot](https://github.com/baptisteArno/typebot.io)** — Open-source conversational forms and feedback collection.
-- **[Open Web Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics)** — Self-hosted web analytics.
-- **[Matomo](https://github.com/matomo-org/matomo)** — Open-source web analytics and behavioral data collection.
-- **[PostHog](https://github.com/PostHog/posthog)** — Open-source product analytics, session recording, feature flags, and experimentation.
-
-### Test Data & Environment Management
-
-- **[WireMock](https://github.com/wiremock/wiremock)** — API mocking and service virtualization.
-- **[MockServer](https://github.com/mock-server/mockserver)** — HTTP/HTTPS service mocking.
-- **[LocalStack](https://github.com/localstack/localstack)** — Local cloud-service emulation for testing.
-- **[Testcontainers](https://github.com/testcontainers/testcontainers-java)** — Containerized dependencies for repeatable tests.
-- **[Docker](https://github.com/moby/moby)** — Containerized test environments.
-- **[Kubernetes](https://github.com/kubernetes/kubernetes)** — Infrastructure for large-scale distributed testing.
-
-### Observability & Test Analytics
-
-- **[Grafana](https://github.com/grafana/grafana)** — Test and QA dashboards.
-- **[Prometheus](https://github.com/prometheus/prometheus)** — Metrics collection.
-- **[OpenTelemetry](https://github.com/open-telemetry/opentelemetry-collector)** — Distributed telemetry.
-- **[Jaeger](https://github.com/jaegertracing/jaeger)** — Distributed tracing.
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** — Search and analytics.
-- **[Loki](https://github.com/grafana/loki)** — Log aggregation.
-
-### AI-Assisted Testing
-
-- **[OpenHands](https://github.com/All-Hands-AI/OpenHands)** — Open-source AI coding agent useful for generating and modifying tests.
-- **[SWE-agent](https://github.com/SWE-agent/SWE-agent)** — AI agent for software-engineering tasks that can assist with bug reproduction and test creation.
-- **[Cline](https://github.com/cline/cline)** — Open-source coding agent useful for AI-assisted test generation and debugging.
-- **[OpenTest](https://github.com/mcdcorp/opentest)** — Automation infrastructure that can serve as an execution layer for AI-generated tests.
-- **[Playwright](https://github.com/microsoft/playwright)** — Strong browser automation foundation for AI-generated end-to-end tests.
-- **[Appium](https://github.com/appium/appium)** — Mobile automation foundation for AI-generated mobile test flows.
-
-## Open-Source Crowdtesting Stack
-
-A true open-source equivalent to a commercial crowdtesting platform needs considerably more than a test runner. The architecture can be assembled from several layers:
-
-```text
-                         ┌──────────────────────────────────────┐
-                         │             Product Under Test        │
-                         │                                      │
-                         │ Web / Mobile / Desktop / API / IoT   │
-                         └──────────────────┬───────────────────┘
-                                            │
-                                            ▼
-                         ┌──────────────────────────────────────┐
-                         │          Crowd Orchestration           │
-                         │                                      │
-                         │ Tester Recruitment / Matching         │
-                         │ Test Cycles / Assignments             │
-                         │ Scheduling / Incentives               │
-                         │ Geographic & Device Targeting         │
-                         └──────────────────┬───────────────────┘
-                                            │
-                     ┌──────────────────────┼──────────────────────┐
-                     │                      │                      │
-                     ▼                      ▼                      ▼
-            ┌────────────────┐     ┌────────────────┐     ┌────────────────┐
-            │ Human Testers  │     │ Automated Tests│     │ Real Devices  │
-            │                │     │                │     │                │
-            │ QA Experts     │     │ Playwright     │     │ Android        │
-            │ End Users      │     │ Selenium       │     │ iOS            │
-            │ Domain Experts │     │ Appium         │     │ Smart TVs      │
-            │ Local Testers  │     │ Cypress        │     │ Browsers       │
-            └───────┬────────┘     └───────┬────────┘     └───────┬────────┘
-                    │                      │                      │
-                    └──────────────────────┼──────────────────────┘
-                                           │
-                                           ▼
-                         ┌──────────────────────────────────────┐
-                         │           Test Management              │
-                         │                                      │
-                         │ OpenTMI / TestLink / Kiwi TCMS       │
-                         │ QA Studio / Testrium                  │
-                         └──────────────────┬───────────────────┘
-                                            │
-                                            ▼
-                         ┌──────────────────────────────────────┐
-                         │          Test Execution Layer          │
-                         │                                      │
-                         │ Selenium / Playwright / Appium       │
-                         │ OpenTest / Robot Framework             │
-                         │ pytest / JUnit / Cypress                │
-                         └──────────────────┬───────────────────┘
-                                            │
-                         ┌──────────────────┼──────────────────┐
-                         │                  │                  │
-                         ▼                  ▼                  ▼
-                ┌────────────────┐ ┌────────────────┐ ┌────────────────┐
-                │ Web Browsers   │ │ Mobile Devices │ │ APIs / Backend │
-                │                │ │                │ │                │
-                │ Chrome         │ │ Android        │ │ REST           │
-                │ Firefox        │ │ iOS            │ │ GraphQL        │
-                │ Safari         │ │ Tablets        │ │ WebSockets     │
-                │ Edge           │ │ Smart TVs      │ │ Microservices  │
-                └───────┬────────┘ └───────┬────────┘ └───────┬────────┘
-                        │                  │                  │
-                        └──────────────────┼──────────────────┘
-                                           │
-                                           ▼
-                         ┌──────────────────────────────────────┐
-                         │        Results & Evidence              │
-                         │                                      │
-                         │ Screenshots / Video / Logs            │
-                         │ Network Data / Device Information      │
-                         │ Test Results / Reproduction Steps      │
-                         └──────────────────┬───────────────────┘
-                                            │
-                                            ▼
-                         ┌──────────────────────────────────────┐
-                         │       Reporting & Analytics             │
-                         │                                      │
-                         │ Allure / ReportPortal / Grafana        │
-                         │ Pass Rates / Coverage / Defects        │
-                         │ Tester Performance / Trends             │
-                         └──────────────────┬───────────────────┘
-                                            │
-                                            ▼
-                         ┌──────────────────────────────────────┐
-                         │        Bug & Issue Management           │
-                         │                                      │
-                         │ MantisBT / Redmine / Plane             │
-                         │ Jira / GitHub / GitLab                  │
-                         └──────────────────┬───────────────────┘
-                                            │
-                                            ▼
-                         ┌──────────────────────────────────────┐
-                         │             CI/CD Pipeline              │
-                         │                                      │
-                         │ Jenkins / GitLab CI / GitHub Actions  │
-                         │ Tekton / Argo Workflows                 │
-                         └──────────────────────────────────────┘
-
-```
-
-
-### Recommended Open-Source Combinations
-
-**Self-Hosted Test Management**
-
-`OpenTMI + TestLink/Kiwi TCMS + Allure`
-
-Use OpenTMI for test/build/device relationships, a test-management system for test planning, and Allure for reporting.
-
-**Distributed Web Crowdtesting**
-
-`Playwright + Selenium Grid + OpenTest + ReportPortal`
-
-Use browser automation for repeatable tests while allowing geographically distributed workers to execute test suites.
-
-**Real-Device Crowdtesting**
-
-`Appium + GADS + OpenTMI + Allure`
-
-Use GADS or another device-farm layer for physical devices, Appium for mobile automation, OpenTMI for test/device management, and Allure for results.
-
-**Human + Automated Testing**
-
-`Test Management + Crowd Workers + Playwright/Appium + ReportPortal`
-
-Human testers perform exploratory, usability, localization, accessibility, and edge-case testing while automated workers provide deterministic regression coverage.
-
-**Open-Source QA Platform**
-
-`OpenTMI + Playwright + Appium + Selenium Grid + ReportPortal + MantisBT + Jenkins`
-
-This provides a strong foundation for building a self-hosted QA/crowdtesting infrastructure.
-
-**Full Open-Source Crowdtesting Platform**
-
-`Tester Portal → Tester Matching → Test Management → Device/Browser Farm → Test Execution → Evidence Collection → AI Triage → Bug Tracking → Analytics → Payments`
-
-The major missing piece compared with Applause/Testlio is the **global tester marketplace and managed human operations layer**. That layer would need to be built independently using user registration, identity verification, tester qualification, geographic/device profiling, assignment algorithms, reputation scoring, payments, dispute resolution, and quality-control workflows.
-
-## Important Crowdtesting Concepts
-
-A complete crowdtesting ecosystem typically combines several capabilities:
-
-* **Crowdtesting** — Software testing performed by a distributed community of testers.
-* **Crowdsourced Testing** — Distributed testing using external contributors.
-* **QA-as-a-Service** — Outsourced software quality assurance.
-* **Managed Testing** — Vendor-managed testing operations.
-* **Global Testing** — Testing across countries and regions.
-* **Real-World Testing** — Testing under real customer conditions.
-* **Human-in-the-Loop Testing** — Combining humans with automated testing.
-* **Distributed QA** — QA executed across geographically distributed testers.
-* **Tester Community** — Network of independent software testers.
-* **Tester Marketplace** — Marketplace connecting customers with testers.
-* **Tester Recruitment** — Recruiting participants for testing.
-* **Tester Vetting** — Verifying tester skills and reliability.
-* **Tester Qualification** — Assessing testers for specialized projects.
-* **Tester Matching** — Matching testers to projects based on requirements.
-* **Tester Profiling** — Maintaining tester capabilities and device profiles.
-* **Tester Reputation** — Ranking testers based on historical performance.
-* **Tester Rating** — Measuring tester quality.
-* **Tester Performance Analytics** — Measuring tester productivity and accuracy.
-* **Tester Incentives** — Rewarding testers for successful testing.
-* **Tester Payments** — Paying testers for completed work.
-* **Tester Payout Management** — Managing distributed tester compensation.
-* **Test Assignment** — Assigning testing tasks to participants.
-* **Test Cycle Management** — Organizing testing into cycles.
-* **Test Campaign Management** — Managing large testing campaigns.
-* **Test Scheduling** — Scheduling testing activities.
-* **Test Prioritization** — Prioritizing tests based on risk.
-* **Test Planning** — Defining testing objectives and scope.
-* **Test Case Management** — Creating and maintaining test cases.
-* **Test Execution Management** — Tracking test execution.
-* **Exploratory Testing** — Human-driven discovery of unexpected defects.
-* **Manual Testing** — Human execution of test scenarios.
-* **Functional Testing** — Verifying application functionality.
-* **Regression Testing** — Verifying that changes do not break existing functionality.
-* **Smoke Testing** — Rapid validation of basic functionality.
-* **Sanity Testing** — Focused validation after changes.
-* **Integration Testing** — Testing component interactions.
-* **System Testing** — Testing complete systems.
-* **End-to-End Testing** — Testing complete user workflows.
-* **Acceptance Testing** — Validating software against acceptance criteria.
-* **Beta Testing** — Testing software with external users before release.
-* **Alpha Testing** — Early testing before public beta.
-* **User Acceptance Testing** — Customer-oriented validation.
-* **Usability Testing** — Measuring ease of use.
-* **UX Testing** — Evaluating user experience.
-* **User Research** — Understanding user behavior and needs.
-* **User Feedback** — Collecting qualitative and quantitative feedback.
-* **Participant Recruitment** — Recruiting representative users.
-* **Participant Screening** — Selecting appropriate participants.
-* **Participant Segmentation** — Grouping participants by demographics or behavior.
-* **Demographic Targeting** — Recruiting specific demographic groups.
-* **Geographic Targeting** — Recruiting testers from particular locations.
-* **Device Targeting** — Recruiting testers with specific devices.
-* **OS Targeting** — Testing specific operating-system versions.
-* **Browser Targeting** — Testing browser-specific behavior.
-* **Network Testing** — Testing under different network conditions.
-* **Localization Testing** — Validating localized software.
-* **Internationalization Testing** — Testing software for global readiness.
-* **Translation Testing** — Validating translated content.
-* **Accessibility Testing** — Testing accessibility for users with disabilities.
-* **Payments Testing** — Testing payment flows and payment instruments.
-* **Financial Testing** — Testing financial workflows.
-* **Security Testing** — Identifying security-related defects.
-* **Privacy Testing** — Validating privacy behavior.
-* **Performance Testing** — Measuring performance under load.
-* **Load Testing** — Testing behavior under expected load.
-* **Stress Testing** — Testing beyond expected capacity.
-* **Soak Testing** — Testing over extended periods.
-* **Compatibility Testing** — Testing across environments.
-* **Cross-Browser Testing** — Testing multiple browsers.
-* **Cross-Device Testing** — Testing multiple devices.
-* **Cross-Platform Testing** — Testing multiple platforms.
-* **Mobile Testing** — Testing mobile applications.
-* **Desktop Testing** — Testing desktop software.
-* **Web Testing** — Testing web applications.
-* **API Testing** — Testing APIs.
-* **IoT Testing** — Testing connected devices.
-* **Smart-TV Testing** — Testing connected television platforms.
-* **Automotive Testing** — Testing automotive digital systems.
-* **Wearable Testing** — Testing wearable applications.
-* **Game Testing** — Testing games and interactive applications.
-* **Voice Testing** — Testing voice interfaces.
-* **AI Testing** — Testing artificial-intelligence systems.
-* **LLM Evaluation** — Evaluating large-language-model behavior.
-* **Agentic AI Testing** — Testing autonomous AI agents.
-* **AI Safety Testing** — Testing AI systems for unsafe behavior.
-* **AI Red Teaming** — Adversarial evaluation of AI systems.
-* **Human Evaluation** — Human assessment of AI outputs.
-* **Model Quality Evaluation** — Measuring model performance.
-* **Prompt Testing** — Evaluating prompt behavior.
-* **Multimodal Testing** — Testing text/image/audio/video systems.
-* **Synthetic Testing** — Automated testing using generated scenarios.
-* **Automated Testing** — Machine-executed tests.
-* **Test Automation** — Automating repetitive test workflows.
-* **Browser Automation** — Automated browser interaction.
-* **Mobile Automation** — Automated mobile testing.
-* **API Automation** — Automated API testing.
-* **Distributed Test Execution** — Running tests across multiple workers.
-* **Parallel Testing** — Running tests simultaneously.
-* **Device Farm** — Infrastructure containing many real or virtual devices.
-* **Browser Farm** — Infrastructure containing many browser environments.
-* **Real Device Testing** — Testing on physical devices.
-* **Virtual Device Testing** — Testing on emulators and simulators.
-* **Remote Device Access** — Controlling physical devices remotely.
-* **Device Pool Management** — Managing available testing devices.
-* **Device Reservation** — Reserving devices for tests.
-* **Device Fingerprinting** — Recording device characteristics.
-* **Environment Management** — Managing testing environments.
-* **Test Data Management** — Managing test datasets.
-* **Test Data Generation** — Creating test data.
-* **Mocking** — Simulating external systems.
-* **Service Virtualization** — Simulating unavailable dependencies.
-* **Network Simulation** — Reproducing network conditions.
-* **Geo Testing** — Testing location-dependent behavior.
-* **Proxy Testing** — Testing through controlled network proxies.
-* **Chaos Testing** — Testing under failure conditions.
-* **Fault Injection** — Intentionally introducing failures.
-* **Bug Discovery** — Finding defects.
-* **Bug Reporting** — Recording defects.
-* **Bug Triage** — Prioritizing and categorizing defects.
-* **Bug Deduplication** — Detecting duplicate reports.
-* **Bug Reproduction** — Reproducing reported defects.
-* **Severity Classification** — Ranking defect impact.
-* **Priority Classification** — Ranking remediation urgency.
-* **Evidence Collection** — Capturing proof of defects.
-* **Screenshot Capture** — Capturing visual evidence.
-* **Video Capture** — Recording testing sessions.
-* **Console Log Capture** — Capturing browser/device logs.
-* **Network Log Capture** — Capturing network activity.
-* **Crash Reporting** — Recording application crashes.
-* **Session Recording** — Recording user-testing sessions.
-* **Test Artifact Management** — Managing screenshots, logs, videos, and reports.
-* **Test Reporting** — Producing test results.
-* **Test Analytics** — Analyzing testing performance.
-* **Test Coverage** — Measuring testing scope.
-* **Code Coverage** — Measuring executed code.
-* **Device Coverage** — Measuring device combinations tested.
-* **Browser Coverage** — Measuring browser combinations.
-* **Geographic Coverage** — Measuring geographical coverage.
-* **Demographic Coverage** — Measuring participant diversity.
-* **Risk-Based Testing** — Prioritizing high-risk areas.
-* **Release Readiness** — Determining whether software is ready to ship.
-* **Quality Gates** — Automated release-quality thresholds.
-* **Continuous Testing** — Testing continuously throughout development.
-* **Shift-Left Testing** — Moving testing earlier in development.
-* **Shift-Right Testing** — Testing in production-like environments.
-* **CI Testing** — Testing integrated with continuous integration.
-* **CD Testing** — Testing integrated with continuous delivery.
-* **TestOps** — Operational management of testing infrastructure.
-* **Quality Engineering** — Engineering-focused approach to software quality.
-* **Quality Intelligence** — Analytics-driven quality management.
-* **Defect Intelligence** — Analytics around defects and failures.
-* **Test Intelligence** — Data-driven testing optimization.
-* **AI Test Generation** — Generating tests with AI.
-* **AI Test Maintenance** — Automatically maintaining tests.
-* **AI Test Triage** — AI-assisted defect classification.
-* **AI Bug Deduplication** — AI-assisted duplicate detection.
-* **AI Failure Analysis** — Automated analysis of failed tests.
-* **Self-Healing Tests** — Automatically adapting tests to UI changes.
-* **Autonomous Testing** — AI-driven test execution and planning.
-* **Agentic Testing** — Autonomous agents performing testing tasks.
-* **Human-AI Testing** — Combining human testers and AI.
-* **Crowd + Automation** — Combining human crowdtesting with automated testing.
-* **Tester-Generated Tests** — Tests created by distributed testers.
-* **Real-World Scenario Testing** — Testing actual customer conditions.
-* **Edge-Case Testing** — Finding unusual or uncommon defects.
-* **Adversarial Testing** — Intentionally trying to break software.
-* **Red-Team Testing** — Adversarial testing by specialized testers.
-* **Scenario Testing** — Testing complete scenarios.
-* **Persona Testing** — Testing from defined user perspectives.
-* **Journey Testing** — Testing complete customer journeys.
-* **Localization Crowdsourcing** — Using local testers to validate localized products.
-* **Accessibility Crowdsourcing** — Using users with disabilities for accessibility validation.
-* **Global Beta Testing** — Running beta programs across countries.
-* **Closed Beta** — Restricted beta testing.
-* **Open Beta** — Public beta testing.
-* **Private Beta** — Invitation-only testing.
-* **Community Testing** — Testing through a user community.
-* **Early Access Testing** — Testing products with early users.
-* **Feedback Management** — Managing user feedback.
-* **Feedback Aggregation** — Combining feedback from multiple participants.
-* **Sentiment Analysis** — Analyzing qualitative feedback.
-* **UX Analytics** — Measuring user experience.
-* **Session Analytics** — Analyzing testing sessions.
-* **Participant Analytics** — Measuring participant behavior.
-* **Tester Quality Scoring** — Ranking tester reliability.
-* **Tester Fraud Detection** — Detecting low-quality or fraudulent testing.
-* **Submission Quality Control** — Validating tester submissions.
-* **Crowd Quality Assurance** — Maintaining quality across distributed testers.
-* **Test Result Verification** — Validating test submissions.
-* **Independent Verification** — Having multiple testers verify findings.
-* **Consensus Testing** — Comparing results across testers.
-* **Reproducibility Scoring** — Measuring whether defects can be reproduced.
-* **Crowd Consensus** — Aggregating distributed tester observations.
-* **Test Incentive Design** — Designing rewards for high-quality testing.
-* **Gamified Testing** — Using gamification to motivate testers.
-* **Tester Reputation Systems** — Building long-term tester quality profiles.
-* **Crowd Matching Algorithms** — Matching testers with appropriate projects.
-* **Dynamic Tester Allocation** — Dynamically assigning testers.
-* **Follow-the-Sun Testing** — Continuous testing across time zones.
-* **24/7 Testing** — Continuous global testing.
-* **On-Demand Testing** — Rapidly launching test campaigns.
-* **Burst Testing** — Scaling tester capacity temporarily.
-* **Elastic QA** — Dynamically scaling QA resources.
-* **Testing-as-a-Service** — Outsourced testing delivered as a service.
-* **QA Marketplace** — Marketplace for testing services.
-* **Testing Workforce Platform** — Platform for managing distributed testers.
-* **Tester Workforce Management** — Managing external testing resources.
-* **Crowd Workforce Management** — Managing large distributed testing communities.
-* **Tester Identity Verification** — Verifying tester identities.
-* **Tester Skill Verification** — Verifying tester capabilities.
-* **Tester Certification** — Formal tester qualification.
-* **Tester Onboarding** — Bringing testers into a platform.
-* **Tester Training** — Educating testers on products and test methodologies.
-* **Tester Knowledge Management** — Maintaining tester knowledge.
-* **Tester Community Management** — Managing the tester community.
-* **Tester Communication** — Communicating with distributed testers.
-* **Tester Support** — Supporting testers during campaigns.
-* **Crowd Governance** — Establishing rules and controls for crowdtesting.
-* **Crowd Moderation** — Managing tester behavior and submissions.
-* **Crowd Privacy** — Protecting tester and customer information.
-* **Secure Crowdtesting** — Protecting software and data exposed to external testers.
-* **Confidential Testing** — Testing under confidentiality restrictions.
-* **NDA-Based Testing** — Using contractual confidentiality controls.
-* **Sandbox Testing** — Providing isolated testing environments.
-* **Test Environment Isolation** — Preventing testers from accessing unrelated systems.
-* **Credential Isolation** — Protecting test credentials.
-* **Synthetic Test Accounts** — Using non-production accounts.
-* **Production-Safe Testing** — Preventing testing from damaging production systems.
-* **Test Access Control** — Controlling tester access.
-* **Role-Based Testing Access** — Restricting tester capabilities.
-* **Audit Trails** — Recording testing activities.
-* **Testing Compliance** — Meeting regulatory requirements.
-* **Data Residency** — Controlling where testing data is stored.
-* **Privacy-Preserving Testing** — Protecting personal data during testing.
-* **GDPR Testing** — Testing privacy and data-protection requirements.
-* **Accessibility Compliance Testing** — Validating accessibility standards.
-* **PCI Testing** — Testing payment environments.
-* **SOC 2 Testing Controls** — Supporting controlled testing workflows.
-* **Enterprise Crowdtesting** — Enterprise-grade distributed testing.
-* **Crowdtesting APIs** — Programmatic campaign management.
-* **Crowdtesting Webhooks** — Event-driven integrations.
-* **Jira Integration** — Connecting testing to issue management.
-* **GitHub Integration** — Connecting testing to development workflows.
-* **GitLab Integration** — Connecting testing to DevOps workflows.
-* **Slack Integration** — Sending testing alerts.
-* **CI/CD Integration** — Connecting crowdtesting to software delivery.
-* **Test Automation Integration** — Combining crowd and automation.
-* **Hybrid QA** — Human plus automated quality assurance.
-* **Continuous Quality** — Continuous measurement of software quality.
-* **Release Quality Intelligence** — Data-driven release decisions.
-* **Quality Engineering Platform** — Unified quality engineering infrastructure.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow the existing format).
-3. Include: name, official link or GitHub repository, 1–2 sentence description, and whether it is SaaS/hosted or open-source.
-4. Prefer active projects with meaningful documentation and recent development activity.
-5. For open-source projects, accurately identify the primary capability — test management, automation, device farms, reporting, bug tracking, distributed execution, or user research.
-6. Do not label general-purpose testing infrastructure as a complete crowdtesting marketplace.
-7. Clearly distinguish **OSI-approved open source**, **source-available**, **open-core**, and **commercial hosted** projects.
-8. Verify the project's current license before adding it.
-9. Submit a PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-* This is a **community-curated** list — not exhaustive and not an endorsement.
-* Commercial crowdtesting platforms generally provide proprietary tester communities, recruitment, vetting, project management, payments, test orchestration, quality control, and customer support in addition to software.
-* The open-source ecosystem is much stronger in **testing infrastructure** than in complete crowdtesting marketplaces.
-* Open-source testing tools do not automatically provide a global network of qualified human testers.
-* Source-available projects should not be represented as OSI-approved open source.
-* Always verify the current license, project activity, security posture, and self-hosting requirements before adoption.
-* Testing production systems, customer data, payment systems, or proprietary applications with external testers requires appropriate authorization and security controls.
-* Test credentials, personal information, proprietary source code, and customer data should be isolated and protected.
-* Crowdtesting programs should use appropriate NDAs, access controls, sandbox environments, privacy controls, and data-retention policies.
-* Human tester results can contain subjective opinions or inconsistent findings. Important defects should be reproduced and independently validated.
-* Self-hosted open-source testing infrastructure requires appropriate security hardening, monitoring, backups, patching, and maintenance.
+[![Last Updated](https://img.shields.io/badge/Last_Updated-August_2026-blue.svg?style=flat-square)](https://github.com/ishandutta2007/Awesome-Crowdtesting-Platform)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square)](https://github.com/ishandutta2007/Awesome-Crowdtesting-Platform/pulls)
+[![Awesome](https://img.shields.io/badge/Awesome-Ecosystem-ff69b4.svg?style=flat-square)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 
 ---
 
-**Made for QA engineers, software testers, engineering teams, product managers, UX researchers, release managers, DevOps teams, mobile developers, web developers, and organizations building modern human-in-the-loop testing platforms.**
-Let's make software testing more **open, distributed, automated, real-world, and accessible to everyone**.
+</div>
 
+## 📌 Overview & Ecosystem Architecture
+
+**Crowdtesting (Crowdsourced Testing)** harnesses distributed, global communities of vetted QA professionals, software testers, domain specialists, and everyday end users to test software applications under real-world conditions. Unlike synthetic automated tests run on identical staging runners, crowdtesting evaluates digital products across thousands of real physical devices, operating systems, cellular networks, geographic regions, languages, accessibility settings, and payment gateways.
+
+### 🔍 Key Areas of Intersection
+- 📱 **Real-Device & Mobile QA:** Android, iOS, iPadOS, Smart TVs, Wearables, and IoT hardware validation.
+- 🧪 **Manual & Exploratory QA:** Bug bashes, edge-case discovery, UX friction analysis, and regression passes.
+- 🌍 **Localization & Payments:** Real-world payment gateway verification, currency handling, and cultural localization.
+- ♿ **Accessibility (a11y) Testing:** WCAG 2.1/2.2 compliance tested directly with assistive-tech users and disabled testers.
+- 🤖 **Human-in-the-Loop AI Evaluation:** Red-teaming, prompt output assessment, hallucination scoring, and multimodal model testing.
+- 🏗️ **Open-Source Infrastructure:** Self-hosted device farms (STF, GADS, scrcpy), test runners (Playwright, Selenium, Appium), and test management systems.
+
+---
+
+## 📑 Table of Contents
+
+- [🏢 SaaS & Hosted Crowdtesting Platforms](#-saas--hosted-crowdtesting-platforms)
+- [⚡ Open-Source GitHub Projects (Ranked by Stars)](#-open-source-github-projects-ranked-by-stars)
+- [🧩 Categorized Open-Source Stacks](#-categorized-open-source-stacks)
+  - [🗂️ Test Management & Orchestration](#️-test-management--orchestration)
+  - [🌐 Browser Automation & Cross-Browser Testing](#-browser-automation--cross-browser-testing)
+  - [📱 Mobile, Physical Device Farms & Remote Control](#-mobile-physical-device-farms--remote-control)
+  - [🚀 Distributed Test Execution & Load Testing](#-distributed-test-execution--load-testing)
+  - [🔄 CI/CD & Automated Pipelines](#-cicd--automated-pipelines)
+  - [🐞 Bug Tracking & Issue Management](#-bug-tracking--issue-management)
+  - [👥 User Research, Usability & Feedback Infrastructure](#-user-research-usability--feedback-infrastructure)
+  - [🧪 Mocking, Test Data & Environment Management](#-mocking-test-data--environment-management)
+  - [📊 Observability, Analytics & Test Reporting](#-observability-analytics--test-reporting)
+  - [🤖 AI-Assisted Testing & Agentic QA](#-ai-assisted-testing--agentic-qa)
+- [🏗️ Full Open-Source Crowdtesting Stack Architecture](#️-full-open-source-crowdtesting-stack-architecture)
+- [💡 Key Crowdtesting Concepts & Terminology](#-key-crowdtesting-concepts--terminology)
+- [📈 Star History](#-star-history)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📜 Disclaimer](#-disclaimer)
+
+---
+
+## 🏢 SaaS & Hosted Crowdtesting Platforms
+
+*Ranked in descending order by company scale (Valuation / Estimated Revenue).*
+
+| Platform | Valuation / Revenue Scale | Description | Pricing (Starting Tier) | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Test IO](https://test.io/)** | **~$10B+ Market Cap / $4.8B+ Revenue** *(EPAM Systems)* | EPAM-backed crowdtesting platform offering continuous QA, real-device regression testing, and rapid bug reproduction by vetted global software testers. | Starts at ~$2,000/month or ~$20,000/year for enterprise testing cycles | No permanent free tier; provides guided platform demos and scoping pilot cycles upon request |
+| **[Applause](https://www.applause.com/)** | **~$1.0B+ Valuation / $200M+ ARR** | Premier managed enterprise crowdtesting platform connecting organizations with 1.5M+ vetted testers for functional, exploratory, localization, accessibility, payments, and UX testing. | Starts at ~$5,000 per project / pilot engagement (annual contracts customized by cycle volume) | No free tier; provides guided scoping consultations and custom pilot demos upon request |
+| **[uTest](https://www.utest.com/)** | **~$1.0B+ Valuation / $200M+ ARR** *(Applause Community)* | Global freelance software testing community powered by Applause, connecting testers with paid crowdtesting, usability, and bug bounty cycles. | 100% Free for testers; client projects contract via Applause starting at ~$5,000+ per engagement | Free forever for individual testers with unlimited access to training via uTest Academy and project invites |
+| **[UserTesting](https://www.usertesting.com/)** *(incl. **[UserZoom](https://www.userzoom.com/)**)* | **~$1.3B Valuation / $180M+ ARR** *(Thoma Bravo)* | Video-first human insight platform for recruiting participants, running unmoderated/moderated usability studies, and gathering UX feedback on live apps and prototypes. | Starts at ~$15,000–$20,000/year for Advanced seat-based tier or test-based consumption packages | No permanent free tier; offers sales-assisted trial/pilot access with sample testing credits upon request |
+| **[Testlio](https://www.testlio.com/)** | **~$350M Valuation / $80M–$100M ARR** | Managed crowdsourced QA platform combining AI orchestration, test run management, and coverage across 600K+ real devices in 150+ countries. | Starts at ~$10,000 per pilot engagement / annual LeoCore platform subscription + flexible Strategic Consumption Fund | No free tier; provides tailored product demonstrations and scoping assessments |
+| **[Centercode](https://www.centercode.com/)** | **~$100M Valuation / ~$25M ARR** | Customer validation and delta/beta test management software featuring automated tester engagement, feedback triaging, and KPI dashboards. | Free forever ($0/month); paid Pro tier starts at $2,000/month (Team tier at $4,000/month) | **Free forever** Starter plan allows up to 20 community members and 1 active project with core delta testing tools |
+| **[User Interviews](https://www.userinterviews.com/)** | **~$100M Valuation / ~$26.5M ARR** *(UserTesting)* | Participant recruitment and panel management platform (Recruit & Research Hub) with access to over 5 million vetted research candidates. | Starts at $49 per completed recruit session; Research CRM plans start at $175/month | Free account creation to browse the participant database; pay-as-you-go with no recurring subscription required |
+| **[Maze](https://maze.co/)** | **~$80M Valuation / ~$20M ARR** | Continuous product discovery platform with prototype testing, tree testing, card sorting, and automated quantitative reports. | Free forever ($0/month); paid Starter plan starts at $99/month (billed annually) | **Free forever** plan includes 1 active study at a time, up to 300 responses/year, and 5 team seats |
+| **[Global App Testing](https://www.globalapptesting.com/)** | **~$60M Valuation / ~$15M ARR** | Crowdsourced software QA platform offering on-demand exploratory, functional, and regression testing with 100K+ vetted testers across 190+ countries. | Starts at ~$10,000 per project engagement or annual subscription | No free tier; provides a complimentary QA audit and pilot test cycle assessment |
+| **[Digivante](https://www.digivante.com/)** | **~$50M Valuation / ~$12M ARR** | Managed crowdtesting platform delivering rapid 24/7 exploratory, regression, accessibility, and functional testing across 150+ countries. | Starts at ~$5,000 per test cycle / audit package | No free tier; offers a complimentary digital performance and accessibility website audit |
+| **[Testbirds](https://www.testbirds.com/)** | **~$40M Valuation / ~$10M ARR** | European crowdtesting provider with 1M+ testers for functional, usability, IoT, and bug-bounty testing across real device configurations. | Starts at €28 (~$30) per BirdCoin credit; self-service tests start from ~€500 (~$540) | No permanent free plan; offers proof-of-concept trials with sample BirdCoin test credits |
+| **[Userlytics](https://www.userlytics.com/)** | **~$35M Valuation / ~$8M ARR** | User research suite supporting moderated/unmoderated usability testing, tree testing, card sorting, and automated AI analysis. | Starts at $49 per session (Pay-as-you-go) or $3,500/year (Custom Enterprise) | No permanent free tier; offers customized pilot trials with 1–2 complimentary sample sessions on request |
+| **[Respondent](https://www.respondent.io/)** | **~$30M Valuation / ~$8M ARR** | High-precision B2B and B2C participant recruitment marketplace for user interviews, focus groups, and usability surveys. | Starts at $40 per participant session (or $34/session with bulk volume credits) | Free account setup to post projects and screen candidates; pay per completed participant session |
+| **[Lookback](https://lookback.com/)** | **~$25M Valuation / ~$6M ARR** | User research platform enabling live stakeholder observation, remote moderated interviews, and video highlight reels. | Starts at $25/month (Freelance plan, billed annually at $300/year) or $49/session | **60-day free trial** with up to 5 research sessions and unlimited preview test sessions (no credit card required) |
+| **[BetaTesting](https://betatesting.com/)** | **~$20M Valuation / ~$5M ARR** | Beta testing and participant recruitment platform for testing hardware, mobile apps, websites, and connected smart devices before launch. | Starts at $99/month (Starter plan, up to 50 testers; Pro at $199/month, Business at $399/month) | **14-day free trial** on self-serve plans with access to project builder and testing tools |
+| **[Ferpection](https://www.ferpection.com/)** | **~$15M Valuation / ~$4M ARR** | UX research and crowd-based usability testing platform offering managed qualitative research, participant screening, and digital experience audits. | Starts at €2,500 (~$2,700) per research study / testing campaign | No free tier; offers a complimentary UX study consultation and methodology scoping session |
+| **[Trymata](https://trymata.com/)** | **~$15M Valuation / ~$4M ARR** | Usability testing and product analytics suite combining user video recordings, wireframe testing, and UX diagnostic scores. | Starts at $99/month (Team plan, billed annually) | **14-day free trial** with full workspace access and sample test generation (no credit card required) |
+| **[Userfeel](https://www.userfeel.com/)** | **~$12M Valuation / ~$3M ARR** | Usability testing tool providing unmoderated and moderated testing with screener questions, recorded screen/voice sessions, and highlight reels. | Starts at $60 per test (Userfeel tester panel) or $3 per test (bring your own testers) | Pay-as-you-go with no subscription required; offers 1 free sample usability test credit upon demo request |
+| **[PlaybookUX](https://www.playbookux.com/)** | **~$10M Valuation / ~$3M ARR** | AI-powered user research platform for moderated interviews, unmoderated usability studies, card sorting, and tree testing. | Starts at $249/month (Grow plan) or $59 per unmoderated tester session (pay-as-you-go) | **7-day free trial** with access to the Grow workspace features (no credit card required) |
+| **[Ubertesters](https://ubertesters.com/)** | **~$10M Valuation / ~$3M ARR** | Global crowdtesting provider delivering real-device manual, functional, localization, and usability testing across iOS and Android devices. | Starts at ~$5,000 per testing engagement or project cycle | No permanent free tier; offers free initial test consultations and sample QA audit demos |
+| **[Loop11](https://www.loop11.com/)** | **~$8M Valuation / ~$2.5M ARR** | Remote usability testing and UX analytics platform offering quantitative metrics, clickstreams, task analysis, and session replays. | Starts at $199/month (Rapid Insights plan) | **14-day free trial** allowing up to 3 full-scale testing projects with Enterprise feature access (no credit card required) |
+| **[Userbrain](https://www.userbrain.com/)** | **~$8M Valuation / ~$2M ARR** | Remote user testing platform providing fast video recordings and AI-generated insights of real people testing websites and prototypes. | Starts at $99/month (billed annually) or $45 per test credit (pay-as-you-go) | **Free forever** plan allows up to 5 user test sessions/month using your own testers; free trial includes 2 tester credits |
+| **[Crowd4Test](https://www.crowd4test.com/)** | **~$5M Valuation / ~$1.5M ARR** | Crowdsourced software testing platform providing on-demand functional, usability, mobile app, and freelance QA specialist services. | Starts at $49/month (Private tester management) or $25/hour per freelance tester | **14-day free trial** for the private tester management workspace |
+
+---
+
+## ⚡ Open-Source GitHub Projects (Ranked by Stars)
+
+> 💡 **Core Building Blocks:** While commercial crowdtesting platforms provide vetted human networks, these top open-source projects provide the essential technical stack required to build an internal device farm, distributed test runner, AI testing agent, and test management infrastructure.
+
+*The list below is sorted in descending order by GitHub stargazers count.*
+
+1. 📱 **[scrcpy](https://github.com/Genymobile/scrcpy)** [![GitHub stars](https://img.shields.io/github/stars/Genymobile/scrcpy?style=social&color=white)](https://github.com/Genymobile/scrcpy/stargazers) — Ultra-fast display and remote control of Android devices over USB/TCP for physical QA device farms.
+2. 🤖 **[browser-use](https://github.com/browser-use/browser-use)** [![GitHub stars](https://img.shields.io/github/stars/browser-use/browser-use?style=social&color=white)](https://github.com/browser-use/browser-use/stargazers) — Open-source web automation library enabling autonomous LLM agents to interact with websites and perform automated testing.
+3. 🌐 **[Puppeteer](https://github.com/puppeteer/puppeteer)** [![GitHub stars](https://img.shields.io/github/stars/puppeteer/puppeteer?style=social&color=white)](https://github.com/puppeteer/puppeteer/stargazers) — Node.js library providing high-level Chrome/Chromium browser automation for testing and scraping.
+4. 🎭 **[Playwright](https://github.com/microsoft/playwright)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/playwright?style=social&color=white)](https://github.com/microsoft/playwright/stargazers) — Modern cross-browser end-to-end automation framework supporting Chromium, Firefox, and WebKit across Windows, Linux, and macOS.
+5. 🦾 **[OpenHands](https://github.com/All-Hands-AI/OpenHands)** [![GitHub stars](https://img.shields.io/github/stars/All-Hands-AI/OpenHands?style=social&color=white)](https://github.com/All-Hands-AI/OpenHands/stargazers) — Open-source AI software engineering agent capable of writing, executing, and fixing automated QA test suites.
+6. 📊 **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) — Operational visualization platform for monitoring QA test pipelines, pass/fail rates, and infrastructure metrics.
+7. 💻 **[Cline](https://github.com/cline/cline)** [![GitHub stars](https://img.shields.io/github/stars/cline/cline?style=social&color=white)](https://github.com/cline/cline/stargazers) — Autonomous AI coding assistant inside VS Code that generates and executes automated tests and fixes failing test runs.
+8. 📈 **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers) — Monitoring system and time-series database for tracking automated test runners and cluster health.
+9. ☁️ **[LocalStack](https://github.com/localstack/localstack)** [![GitHub stars](https://img.shields.io/github/stars/localstack/localstack?style=social&color=white)](https://github.com/localstack/localstack/stargazers) — Fully functional local cloud emulator for testing AWS applications offline in CI environments.
+10. 📋 **[Plane](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers) — Open-source project management and issue tracking software for managing defect triage and testing sprints.
+11. 🌲 **[Cypress](https://github.com/cypress-io/cypress)** [![GitHub stars](https://img.shields.io/github/stars/cypress-io/cypress?style=social&color=white)](https://github.com/cypress-io/cypress/stargazers) — Developer-friendly JavaScript end-to-end web testing framework with time-travel debugging.
+12. 🦔 **[PostHog](https://github.com/PostHog/posthog)** [![GitHub stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers) — All-in-one product analytics, session replay, and feature flagging platform for gathering real-user testing telemetry.
+13. 🧪 **[Selenium](https://github.com/SeleniumHQ/selenium)** [![GitHub stars](https://img.shields.io/github/stars/SeleniumHQ/selenium?style=social&color=white)](https://github.com/SeleniumHQ/selenium/stargazers) — The industry-standard browser automation framework and foundational technology for distributed web testing grids.
+14. ⚡ **[k6](https://github.com/grafana/k6)** [![GitHub stars](https://img.shields.io/github/stars/grafana/k6?style=social&color=white)](https://github.com/grafana/k6/stargazers) — Modern, developer-centric performance, load, and stress testing tool built in Go with JavaScript test scripts.
+15. 🪵 **[Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers) — Horizontally scalable, highly available log aggregation system for collecting test runner and device logs.
+16. 🦗 **[Locust](https://github.com/locustio/locust)** [![GitHub stars](https://img.shields.io/github/stars/locustio/locust?style=social&color=white)](https://github.com/locustio/locust/stargazers) — Python-based distributed load-testing tool for defining user behavior scenarios with plain code.
+17. 🏗️ **[Jenkins](https://github.com/jenkinsci/jenkins)** [![GitHub stars](https://img.shields.io/github/stars/jenkinsci/jenkins?style=social&color=white)](https://github.com/jenkinsci/jenkins/stargazers) — Leading open-source automation server supporting continuous integration and distributed test execution.
+18. 🦊 **[GitLab](https://github.com/gitlabhq/gitlabhq)** [![GitHub stars](https://img.shields.io/github/stars/gitlabhq/gitlabhq?style=social&color=white)](https://github.com/gitlabhq/gitlabhq/stargazers) — Complete DevOps platform with native CI/CD pipelines, parallel test runners, and test report analysis.
+19. 🎭 **[Stagehand](https://github.com/browserbase/stagehand)** [![GitHub stars](https://img.shields.io/github/stars/browserbase/stagehand?style=social&color=white)](https://github.com/browserbase/stagehand/stargazers) — AI web browsing framework built on Playwright with natural language actions and resilient selectors.
+20. 🔍 **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers) — CNCF distributed tracing platform for troubleshooting transactions and latency during performance tests.
+21. 📱 **[Appium](https://github.com/appium/appium)** [![GitHub stars](https://img.shields.io/github/stars/appium/appium?style=social&color=white)](https://github.com/appium/appium/stargazers) — Universal cross-platform automation ecosystem for testing native, hybrid, and web apps on iOS and Android.
+22. 📈 **[Matomo](https://github.com/matomo-org/matomo)** [![GitHub stars](https://img.shields.io/github/stars/matomo-org/matomo?style=social&color=white)](https://github.com/matomo-org/matomo/stargazers) — Privacy-focused open-source web analytics and user behavioral tracking suite.
+23. 🧠 **[SWE-agent](https://github.com/SWE-agent/SWE-agent)** [![GitHub stars](https://img.shields.io/github/stars/SWE-agent/SWE-agent?style=social&color=white)](https://github.com/SWE-agent/SWE-agent/stargazers) — Autonomous agent software engineering system capable of diagnosing bug reports and generating regression tests.
+24. 🌊 **[Argo Workflows](https://github.com/argoproj/argo-workflows)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-workflows?style=social&color=white)](https://github.com/argoproj/argo-workflows/stargazers) — Kubernetes-native workflow engine orchestrating parallel containerized test execution at massive scale.
+25. 📑 **[OpenProject](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers) — Open-source project management platform with bug tracking, roadmapping, and task boards.
+26. 🎯 **[Maestro](https://github.com/mobile-dev-inc/maestro)** [![GitHub stars](https://img.shields.io/github/stars/mobile-dev-inc/maestro?style=social&color=white)](https://github.com/mobile-dev-inc/maestro/stargazers) — Painless, developer-friendly mobile UI test automation tool for Android and iOS.
+27. 🎬 **[Midscene](https://github.com/web-infra-dev/midscene)** [![GitHub stars](https://img.shields.io/github/stars/web-infra-dev/midscene?style=social&color=white)](https://github.com/web-infra-dev/midscene/stargazers) — AI-powered UI automation and testing tool with multimodal visual inspection and natural language scripts.
+28. 🐍 **[pytest](https://github.com/pytest-dev/pytest)** [![GitHub stars](https://img.shields.io/github/stars/pytest-dev/pytest?style=social&color=white)](https://github.com/pytest-dev/pytest/stargazers) — Robust, extensible Python testing framework capable of powering distributed test execution grids.
+29. 🔎 **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers) — Distributed search and analytics engine for querying test logs, assertion traces, and defect repositories.
+30. 🧱 **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers) — Open-source in-app user feedback and micro-survey platform for targeted user research and beta testing.
+31. ⚛️ **[Detox](https://github.com/wix/Detox)** [![GitHub stars](https://img.shields.io/github/stars/wix/Detox?style=social&color=white)](https://github.com/wix/Detox/stargazers) — Gray-box end-to-end testing and automation library for React Native mobile applications.
+32. 🤖 **[Robot Framework](https://github.com/robotframework/robotframework)** [![GitHub stars](https://img.shields.io/github/stars/robotframework/robotframework?style=social&color=white)](https://github.com/robotframework/robotframework/stargazers) — Generic keyword-driven test automation framework for acceptance testing and robotic process automation.
+33. 💬 **[Typebot](https://github.com/baptisteArno/typebot.io)** [![GitHub stars](https://img.shields.io/github/stars/baptisteArno/typebot.io?style=social&color=white)](https://github.com/baptisteArno/typebot.io/stargazers) — Conversational form builder for gathering structured qualitative feedback from beta testers.
+34. ☕ **[TestCafe](https://github.com/DevExpress/testcafe)** [![GitHub stars](https://img.shields.io/github/stars/DevExpress/testcafe?style=social&color=white)](https://github.com/DevExpress/testcafe/stargazers) — Pure Node.js end-to-end web testing tool with zero WebDriver setup required.
+35. 🚀 **[WebdriverIO](https://github.com/webdriverio/webdriverio)** [![GitHub stars](https://img.shields.io/github/stars/webdriverio/webdriverio?style=social&color=white)](https://github.com/webdriverio/webdriverio/stargazers) — Next-generation browser and mobile automation test framework for Node.js.
+36. 💨 **[Apache JMeter](https://github.com/apache/jmeter)** [![GitHub stars](https://img.shields.io/github/stars/apache/jmeter?style=social&color=white)](https://github.com/apache/jmeter/stargazers) — Pure Java application designed to load test functional behavior and measure performance.
+37. 💥 **[Artillery](https://github.com/artilleryio/artillery)** [![GitHub stars](https://img.shields.io/github/stars/artilleryio/artillery?style=social&color=white)](https://github.com/artilleryio/artillery/stargazers) — Cloud-scale load, performance, and API reliability testing toolkit.
+38. 📦 **[Tekton](https://github.com/tektoncd/pipeline)** [![GitHub stars](https://img.shields.io/github/stars/tektoncd/pipeline?style=social&color=white)](https://github.com/tektoncd/pipeline/stargazers) — Cloud-native CI/CD pipeline framework for running automated testing workflows on Kubernetes.
+39. 🥋 **[Karate](https://github.com/karatelabs/karate)** [![GitHub stars](https://img.shields.io/github/stars/karatelabs/karate?style=social&color=white)](https://github.com/karatelabs/karate/stargazers) — Unified test automation framework combining API testing, mocks, performance testing, and UI automation.
+40. 🐳 **[Testcontainers Java](https://github.com/testcontainers/testcontainers-java)** [![GitHub stars](https://img.shields.io/github/stars/testcontainers/testcontainers-java?style=social&color=white)](https://github.com/testcontainers/testcontainers-java/stargazers) — Java library providing lightweight, throwaway instances of databases, message brokers, and web browsers.
+41. 📡 **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers) — Vendor-agnostic telemetry data collector for QA performance metrics and distributed traces.
+42. 🔌 **[WireMock](https://github.com/wiremock/wiremock)** [![GitHub stars](https://img.shields.io/github/stars/wiremock/wiremock?style=social&color=white)](https://github.com/wiremock/wiremock/stargazers) — Flexible tool for mocking HTTP APIs to simulate third-party services and isolate system testing.
+43. ☕ **[JUnit 5](https://github.com/junit-team/junit5)** [![GitHub stars](https://img.shields.io/github/stars/junit-team/junit5?style=social&color=white)](https://github.com/junit-team/junit5/stargazers) — The standard testing framework for Java and the JVM.
+44. ⚡ **[Gatling](https://github.com/gatling/gatling)** [![GitHub stars](https://img.shields.io/github/stars/gatling/gatling?style=social&color=white)](https://github.com/gatling/gatling/stargazers) — High-performance load and stress testing tool with code-as-configuration in Scala, Java, and Kotlin.
+45. 🔴 **[Redmine](https://github.com/redmine/redmine)** [![GitHub stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers) — Flexible, open-source project management and issue-tracking web application.
+46. 📑 **[Allure Report](https://github.com/allure-framework/allure2)** [![GitHub stars](https://img.shields.io/github/stars/allure-framework/allure2?style=social&color=white)](https://github.com/allure-framework/allure2/stargazers) — Flexible, lightweight multi-language test reporting tool with rich visual execution charts.
+47. 🧪 **[MockServer](https://github.com/mock-server/mockserver)** [![GitHub stars](https://img.shields.io/github/stars/mock-server/mockserver?style=social&color=white)](https://github.com/mock-server/mockserver/stargazers) — Mocking and proxying HTTP/HTTPS server for integration and unit test verification.
+48. 🚜 **[Smartphone Test Farm (STF)](https://github.com/DeviceFarmer/stf)** [![GitHub stars](https://img.shields.io/github/stars/DeviceFarmer/stf?style=social&color=white)](https://github.com/DeviceFarmer/stf/stargazers) — Open-source mobile device farm software for controlling and debugging Android devices remotely from your browser.
+49. 📋 **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers) — Self-hosted open-source online survey application for collecting detailed user feedback and research.
+50. 📊 **[Open Web Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics)** [![GitHub stars](https://img.shields.io/github/stars/Open-Web-Analytics/Open-Web-Analytics?style=social&color=white)](https://github.com/Open-Web-Analytics/Open-Web-Analytics/stargazers) — Open-source web analytics framework for tracking tester user flows and heatmaps.
+51. ⚡ **[Selenoid](https://github.com/aerokube/selenoid)** [![GitHub stars](https://img.shields.io/github/stars/aerokube/selenoid?style=social&color=white)](https://github.com/aerokube/selenoid/stargazers) — Lightweight, lightning-fast implementation of Selenium hub running browsers in Docker containers.
+52. 🐳 **[Zalenium](https://github.com/zalando/zalenium)** [![GitHub stars](https://img.shields.io/github/stars/zalando/zalenium?style=social&color=white)](https://github.com/zalando/zalenium/stargazers) — Scalable Selenium Grid with video recording and dynamic container scaling on Kubernetes/Docker.
+53. ☕ **[TestNG](https://github.com/testng-team/testng)** [![GitHub stars](https://img.shields.io/github/stars/testng-team/testng?style=social&color=white)](https://github.com/testng-team/testng/stargazers) — Java testing framework inspired by JUnit and NUnit with support for data providers and parallel test runs.
+54. 📊 **[ReportPortal](https://github.com/reportportal/reportportal)** [![GitHub stars](https://img.shields.io/github/stars/reportportal/reportportal?style=social&color=white)](https://github.com/reportportal/reportportal/stargazers) — AI-powered test automation analytics and reporting dashboard for centralized test result analysis.
+55. 🔍 **[Appium Inspector](https://github.com/appium/appium-inspector)** [![GitHub stars](https://img.shields.io/github/stars/appium/appium-inspector?style=social&color=white)](https://github.com/appium/appium-inspector/stargazers) — GUI tool for inspecting mobile application UI hierarchies and building Appium automation scripts.
+56. 🐛 **[MantisBT](https://github.com/mantisbt/mantisbt)** [![GitHub stars](https://img.shields.io/github/stars/mantisbt/mantisbt?style=social&color=white)](https://github.com/mantisbt/mantisbt/stargazers) — Popular, lightweight open-source web-based bug tracking system.
+57. 📑 **[TestLink](https://github.com/TestLinkOpenSourceTRMS/testlink-code)** [![GitHub stars](https://img.shields.io/github/stars/TestLinkOpenSourceTRMS/testlink-code?style=social&color=white)](https://github.com/TestLinkOpenSourceTRMS/testlink-code/stargazers) — Classic open-source web-based test management and test execution tracking system.
+58. 🥝 **[Kiwi TCMS](https://github.com/kiwitcms/Kiwi)** [![GitHub stars](https://img.shields.io/github/stars/kiwitcms/Kiwi?style=social&color=white)](https://github.com/kiwitcms/Kiwi/stargazers) — Leading open-source test management system designed for manual and automated test operations.
+59. 🤖 **[Android Test](https://github.com/android/android-test)** [![GitHub stars](https://img.shields.io/github/stars/android/android-test?style=social&color=white)](https://github.com/android/android-test/stargazers) — Official Android testing support libraries including Espresso and UI Automator.
+60. 🍎 **[XCTest (Swift)](https://github.com/swiftlang/swift-corelibs-xctest)** [![GitHub stars](https://img.shields.io/github/stars/swiftlang/swift-corelibs-xctest?style=social&color=white)](https://github.com/swiftlang/swift-corelibs-xctest/stargazers) — Open-source implementation of the XCTest API for cross-platform Swift testing.
+61. 🌴 **[Taiga](https://github.com/taigaio/taiga-back)** [![GitHub stars](https://img.shields.io/github/stars/taigaio/taiga-back?style=social&color=white)](https://github.com/taigaio/taiga-back/stargazers) — Agile project management platform for cross-functional agile teams and QA bug tracking.
+62. 🌐 **[Robot Framework Browser](https://github.com/MarketSquare/robotframework-browser)** [![GitHub stars](https://img.shields.io/github/stars/MarketSquare/robotframework-browser?style=social&color=white)](https://github.com/MarketSquare/robotframework-browser/stargazers) — Playwright-powered browser automation library for Robot Framework.
+63. 🚜 **[Appium Device Farm](https://github.com/AppiumTestDistribution/appium-device-farm)** [![GitHub stars](https://img.shields.io/github/stars/AppiumTestDistribution/appium-device-farm?style=social&color=white)](https://github.com/AppiumTestDistribution/appium-device-farm/stargazers) — Appium 2.0 plugin designed to manage and schedule tests across real iOS and Android physical devices.
+64. 🔄 **[OpenTest](https://github.com/mcdcorp/opentest)** [![GitHub stars](https://img.shields.io/github/stars/mcdcorp/opentest?style=social&color=white)](https://github.com/mcdcorp/opentest/stargazers) — Open-source test automation framework supporting distributed test execution across distributed actor networks.
+65. 📱 **[GADS](https://github.com/shamanec/GADS)** [![GitHub stars](https://img.shields.io/github/stars/shamanec/GADS?style=social&color=white)](https://github.com/shamanec/GADS/stargazers) — Self-hosted device farm for remote control and Appium test execution on real iOS, Android, and Smart TV devices.
+66. 🌙 **[Moon](https://github.com/aerokube/moon)** [![GitHub stars](https://img.shields.io/github/stars/aerokube/moon?style=social&color=white)](https://github.com/aerokube/moon/stargazers) — Kubernetes-native browser execution cluster for scalable Selenium and Playwright test grids.
+67. 🔌 **[OpenTMI](https://github.com/OpenTMI/opentmi)** [![GitHub stars](https://img.shields.io/github/stars/OpenTMI/opentmi?style=social&color=white)](https://github.com/OpenTMI/opentmi/stargazers) — Test Management Infrastructure for IoT, embedded devices, and complex test lab automation.
+68. 🛡️ **[ThoroTest](https://github.com/ecamuto/thorotest)** [![GitHub stars](https://img.shields.io/github/stars/ecamuto/thorotest?style=social&color=white)](https://github.com/ecamuto/thorotest/stargazers) — Self-hosted test management platform unifying manual test cases and automated test results.
+69. 🧪 **[Testrium](https://testrium.github.io/testrium/)** [![GitHub stars](https://img.shields.io/github/stars/testrium/testrium?style=social&color=white)](https://github.com/testrium/testrium/stargazers) — Dockerized, open-source test-management system with Jira integration and execution tracking.
+
+---
+
+## 🧩 Categorized Open-Source Stacks
+
+### 🗂️ Test Management & Orchestration
+- **[Allure Report](https://github.com/allure-framework/allure2)** [![GitHub stars](https://img.shields.io/github/stars/allure-framework/allure2?style=social&color=white)](https://github.com/allure-framework/allure2/stargazers) — Multi-language test reporting framework with rich interactive dashboards.
+- **[ReportPortal](https://github.com/reportportal/reportportal)** [![GitHub stars](https://img.shields.io/github/stars/reportportal/reportportal?style=social&color=white)](https://github.com/reportportal/reportportal/stargazers) — AI-powered test result analytics, defect triaging, and test run history.
+- **[TestLink](https://github.com/TestLinkOpenSourceTRMS/testlink-code)** [![GitHub stars](https://img.shields.io/github/stars/TestLinkOpenSourceTRMS/testlink-code?style=social&color=white)](https://github.com/TestLinkOpenSourceTRMS/testlink-code/stargazers) — Web-based test case repository, test plans, and execution tracking.
+- **[Kiwi TCMS](https://github.com/kiwitcms/Kiwi)** [![GitHub stars](https://img.shields.io/github/stars/kiwitcms/Kiwi?style=social&color=white)](https://github.com/kiwitcms/Kiwi/stargazers) — Enterprise test management system for manual and automated QA.
+- **[OpenTMI](https://github.com/OpenTMI/opentmi)** [![GitHub stars](https://img.shields.io/github/stars/OpenTMI/opentmi?style=social&color=white)](https://github.com/OpenTMI/opentmi/stargazers) — Hardware, build, and test case management for distributed test labs.
+- **[ThoroTest](https://github.com/ecamuto/thorotest)** [![GitHub stars](https://img.shields.io/github/stars/ecamuto/thorotest?style=social&color=white)](https://github.com/ecamuto/thorotest/stargazers) — Modern test-management system with test-as-code and Jira integrations.
+- **[Testrium](https://testrium.github.io/testrium/)** [![GitHub stars](https://img.shields.io/github/stars/testrium/testrium?style=social&color=white)](https://github.com/testrium/testrium/stargazers) — Self-hosted test-management system with Docker-based deployment.
+
+### 🌐 Browser Automation & Cross-Browser Testing
+- **[Puppeteer](https://github.com/puppeteer/puppeteer)** [![GitHub stars](https://img.shields.io/github/stars/puppeteer/puppeteer?style=social&color=white)](https://github.com/puppeteer/puppeteer/stargazers) — Headless Chrome/Chromium automation Node.js library.
+- **[Playwright](https://github.com/microsoft/playwright)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/playwright?style=social&color=white)](https://github.com/microsoft/playwright/stargazers) — Multi-browser, multi-language end-to-end automation engine.
+- **[Cypress](https://github.com/cypress-io/cypress)** [![GitHub stars](https://img.shields.io/github/stars/cypress-io/cypress?style=social&color=white)](https://github.com/cypress-io/cypress/stargazers) — Front-end testing tool built for the modern web with DOM-level execution.
+- **[Selenium](https://github.com/SeleniumHQ/selenium)** [![GitHub stars](https://img.shields.io/github/stars/SeleniumHQ/selenium?style=social&color=white)](https://github.com/SeleniumHQ/selenium/stargazers) — Cross-platform browser automation standard with WebDriver and Grid.
+- **[Robot Framework](https://github.com/robotframework/robotframework)** [![GitHub stars](https://img.shields.io/github/stars/robotframework/robotframework?style=social&color=white)](https://github.com/robotframework/robotframework/stargazers) — Keyword-driven acceptance testing and RPA.
+- **[TestCafe](https://github.com/DevExpress/testcafe)** [![GitHub stars](https://img.shields.io/github/stars/DevExpress/testcafe?style=social&color=white)](https://github.com/DevExpress/testcafe/stargazers) — Node.js end-to-end web testing without browser plugins.
+- **[WebdriverIO](https://github.com/webdriverio/webdriverio)** [![GitHub stars](https://img.shields.io/github/stars/webdriverio/webdriverio?style=social&color=white)](https://github.com/webdriverio/webdriverio/stargazers) — Next-gen browser and mobile automation framework for Node.js.
+- **[Selenoid](https://github.com/aerokube/selenoid)** [![GitHub stars](https://img.shields.io/github/stars/aerokube/selenoid?style=social&color=white)](https://github.com/aerokube/selenoid/stargazers) — Lightweight containerized Selenium hub running isolated browser instances.
+- **[Zalenium](https://github.com/zalando/zalenium)** [![GitHub stars](https://img.shields.io/github/stars/zalando/zalenium?style=social&color=white)](https://github.com/zalando/zalenium/stargazers) — Dynamic scalable Selenium Grid with video recording.
+
+### 📱 Mobile, Physical Device Farms & Remote Control
+- **[scrcpy](https://github.com/Genymobile/scrcpy)** [![GitHub stars](https://img.shields.io/github/stars/Genymobile/scrcpy?style=social&color=white)](https://github.com/Genymobile/scrcpy/stargazers) — Real-time remote screen mirroring and control for Android devices over USB/TCP.
+- **[Appium](https://github.com/appium/appium)** [![GitHub stars](https://img.shields.io/github/stars/appium/appium?style=social&color=white)](https://github.com/appium/appium/stargazers) — Cross-platform automation ecosystem for native/hybrid iOS and Android apps.
+- **[Maestro](https://github.com/mobile-dev-inc/maestro)** [![GitHub stars](https://img.shields.io/github/stars/mobile-dev-inc/maestro?style=social&color=white)](https://github.com/mobile-dev-inc/maestro/stargazers) — Next-generation declarative mobile UI testing framework.
+- **[Detox](https://github.com/wix/Detox)** [![GitHub stars](https://img.shields.io/github/stars/wix/Detox?style=social&color=white)](https://github.com/wix/Detox/stargazers) — Gray-box end-to-end testing library for React Native applications.
+- **[Smartphone Test Farm (STF)](https://github.com/DeviceFarmer/stf)** [![GitHub stars](https://img.shields.io/github/stars/DeviceFarmer/stf?style=social&color=white)](https://github.com/DeviceFarmer/stf/stargazers) — Web-based real smartphone test farm management system.
+- **[Appium Inspector](https://github.com/appium/appium-inspector)** [![GitHub stars](https://img.shields.io/github/stars/appium/appium-inspector?style=social&color=white)](https://github.com/appium/appium-inspector/stargazers) — GUI inspector for mobile app hierarchies and locator debugging.
+- **[Appium Device Farm](https://github.com/AppiumTestDistribution/appium-device-farm)** [![GitHub stars](https://img.shields.io/github/stars/AppiumTestDistribution/appium-device-farm?style=social&color=white)](https://github.com/AppiumTestDistribution/appium-device-farm/stargazers) — Device allocation and scheduling plugin for Appium 2.0.
+- **[GADS](https://github.com/shamanec/GADS)** [![GitHub stars](https://img.shields.io/github/stars/shamanec/GADS?style=social&color=white)](https://github.com/shamanec/GADS/stargazers) — Self-hosted device farm for physical iOS, Android, and Smart TV automation.
+
+### 🚀 Distributed Test Execution & Load Testing
+- **[k6](https://github.com/grafana/k6)** [![GitHub stars](https://img.shields.io/github/stars/grafana/k6?style=social&color=white)](https://github.com/grafana/k6/stargazers) — Scriptable developer-centric load testing in Go/JavaScript.
+- **[Locust](https://github.com/locustio/locust)** [![GitHub stars](https://img.shields.io/github/stars/locustio/locust?style=social&color=white)](https://github.com/locustio/locust/stargazers) — Distributed Python load testing tool with swarm execution.
+- **[Apache JMeter](https://github.com/apache/jmeter)** [![GitHub stars](https://img.shields.io/github/stars/apache/jmeter?style=social&color=white)](https://github.com/apache/jmeter/stargazers) — Industry-proven Java load and performance testing suite.
+- **[Artillery](https://github.com/artilleryio/artillery)** [![GitHub stars](https://img.shields.io/github/stars/artilleryio/artillery?style=social&color=white)](https://github.com/artilleryio/artillery/stargazers) — Cloud-scale load and API stress testing framework.
+- **[Gatling](https://github.com/gatling/gatling)** [![GitHub stars](https://img.shields.io/github/stars/gatling/gatling?style=social&color=white)](https://github.com/gatling/gatling/stargazers) — High-concurrency performance and stress testing tool.
+- **[OpenTest](https://github.com/mcdcorp/opentest)** [![GitHub stars](https://img.shields.io/github/stars/mcdcorp/opentest?style=social&color=white)](https://github.com/mcdcorp/opentest/stargazers) — Distributed test execution framework across multi-machine actor pools.
+
+### 🔄 CI/CD & Automated Pipelines
+- **[Jenkins](https://github.com/jenkinsci/jenkins)** [![GitHub stars](https://img.shields.io/github/stars/jenkinsci/jenkins?style=social&color=white)](https://github.com/jenkinsci/jenkins/stargazers) — Extensible open-source CI/CD automation server.
+- **[GitLab](https://github.com/gitlabhq/gitlabhq)** [![GitHub stars](https://img.shields.io/github/stars/gitlabhq/gitlabhq?style=social&color=white)](https://github.com/gitlabhq/gitlabhq/stargazers) — End-to-end DevOps platform with built-in CI/CD pipelines.
+- **[Argo Workflows](https://github.com/argoproj/argo-workflows)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-workflows?style=social&color=white)](https://github.com/argoproj/argo-workflows/stargazers) — Kubernetes-native container workflow orchestrator.
+- **[Tekton](https://github.com/tektoncd/pipeline)** [![GitHub stars](https://img.shields.io/github/stars/tektoncd/pipeline?style=social&color=white)](https://github.com/tektoncd/pipeline/stargazers) — Kubernetes-native CI/CD building blocks and pipeline primitives.
+
+### 🐞 Bug Tracking & Issue Management
+- **[Plane](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers) — Modern open-source project management and issue tracker.
+- **[OpenProject](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers) — Enterprise open-source project and defect management tool.
+- **[Redmine](https://github.com/redmine/redmine)** [![GitHub stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers) — Flexible web-based issue tracking and project coordination.
+- **[MantisBT](https://github.com/mantisbt/mantisbt)** [![GitHub stars](https://img.shields.io/github/stars/mantisbt/mantisbt?style=social&color=white)](https://github.com/mantisbt/mantisbt/stargazers) — Lightweight bug tracking system with email notifications.
+- **[Taiga](https://github.com/taigaio/taiga-back)** [![GitHub stars](https://img.shields.io/github/stars/taigaio/taiga-back?style=social&color=white)](https://github.com/taigaio/taiga-back/stargazers) — Agile project management platform for scrum/kanban teams.
+
+### 👥 User Research, Usability & Feedback Infrastructure
+- **[PostHog](https://github.com/PostHog/posthog)** [![GitHub stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers) — Product analytics, session recording, and user surveys.
+- **[Matomo](https://github.com/matomo-org/matomo)** [![GitHub stars](https://img.shields.io/github/stars/matomo-org/matomo?style=social&color=white)](https://github.com/matomo-org/matomo/stargazers) — Self-hosted privacy-focused analytics and heatmaps.
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers) — In-app micro-surveys and targeted user feedback collection.
+- **[Typebot](https://github.com/baptisteArno/typebot.io)** [![GitHub stars](https://img.shields.io/github/stars/baptisteArno/typebot.io?style=social&color=white)](https://github.com/baptisteArno/typebot.io/stargazers) — Conversational form builder for beta tester feedback.
+- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers) — Comprehensive self-hosted user surveys.
+- **[Open Web Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics)** [![GitHub stars](https://img.shields.io/github/stars/Open-Web-Analytics/Open-Web-Analytics?style=social&color=white)](https://github.com/Open-Web-Analytics/Open-Web-Analytics/stargazers) — Self-hosted web analytics tracking visitor interactions.
+
+### 🧪 Mocking, Test Data & Environment Management
+- **[LocalStack](https://github.com/localstack/localstack)** [![GitHub stars](https://img.shields.io/github/stars/localstack/localstack?style=social&color=white)](https://github.com/localstack/localstack/stargazers) — Local AWS cloud emulator for testing services locally.
+- **[Karate](https://github.com/karatelabs/karate)** [![GitHub stars](https://img.shields.io/github/stars/karatelabs/karate?style=social&color=white)](https://github.com/karatelabs/karate/stargazers) — Unified API testing, contract testing, and test mocking.
+- **[Testcontainers](https://github.com/testcontainers/testcontainers-java)** [![GitHub stars](https://img.shields.io/github/stars/testcontainers/testcontainers-java?style=social&color=white)](https://github.com/testcontainers/testcontainers-java/stargazers) — Throwaway Docker container instances for database and middleware integration testing.
+- **[WireMock](https://github.com/wiremock/wiremock)** [![GitHub stars](https://img.shields.io/github/stars/wiremock/wiremock?style=social&color=white)](https://github.com/wiremock/wiremock/stargazers) — Stubbing and mocking HTTP APIs for fast and deterministic test runs.
+- **[MockServer](https://github.com/mock-server/mockserver)** [![GitHub stars](https://img.shields.io/github/stars/mock-server/mockserver?style=social&color=white)](https://github.com/mock-server/mockserver/stargazers) — Mocking and proxying HTTP/HTTPS requests with verification.
+
+### 📊 Observability, Analytics & Test Reporting
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) — Unified dashboards for QA metrics, test durations, and device farm status.
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers) — Metric collection for test runners and test execution nodes.
+- **[Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers) — Log indexing and search for test runs, device outputs, and crashes.
+- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers) — Distributed tracing for pinpointing test bottlenecks.
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers) — Search engine for analyzing large test artifact repositories.
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers) — Telemetry data collection across test infrastructure.
+
+### 🤖 AI-Assisted Testing & Agentic QA
+- **[browser-use](https://github.com/browser-use/browser-use)** [![GitHub stars](https://img.shields.io/github/stars/browser-use/browser-use?style=social&color=white)](https://github.com/browser-use/browser-use/stargazers) — Make websites accessible for AI agents to execute automated exploration and validation.
+- **[OpenHands](https://github.com/All-Hands-AI/OpenHands)** [![GitHub stars](https://img.shields.io/github/stars/All-Hands-AI/OpenHands?style=social&color=white)](https://github.com/All-Hands-AI/OpenHands/stargazers) — Autonomous AI software engineering agent capable of creating, running, and fixing test suites.
+- **[Cline](https://github.com/cline/cline)** [![GitHub stars](https://img.shields.io/github/stars/cline/cline?style=social&color=white)](https://github.com/cline/cline/stargazers) — Autonomous AI assistant for test writing and automated defect reproduction.
+- **[Stagehand](https://github.com/browserbase/stagehand)** [![GitHub stars](https://img.shields.io/github/stars/browserbase/stagehand?style=social&color=white)](https://github.com/browserbase/stagehand/stargazers) — Natural language web testing framework with self-healing selectors.
+- **[SWE-agent](https://github.com/SWE-agent/SWE-agent)** [![GitHub stars](https://img.shields.io/github/stars/SWE-agent/SWE-agent?style=social&color=white)](https://github.com/SWE-agent/SWE-agent/stargazers) — AI agent that turns GitHub issues into reproduced bug test cases and pull request fixes.
+- **[Midscene](https://github.com/web-infra-dev/midscene)** [![GitHub stars](https://img.shields.io/github/stars/web-infra-dev/midscene?style=social&color=white)](https://github.com/web-infra-dev/midscene/stargazers) — Multimodal AI-driven UI inspection and automated testing.
+
+---
+
+## 🏗️ Full Open-Source Crowdtesting Stack Architecture
+
+A production-grade crowdtesting stack integrates multiple layers from tester recruitment down to device execution:
+
+```text
+ ┌────────────────────────────────────────────────────────────────────────┐
+ │                        📱 Application Under Test                       │
+ │        Web (React/Vue) • Mobile (iOS/Android) • APIs (REST/gRPC) • IoT  │
+ └───────────────────────────────────┬────────────────────────────────────┘
+                                     │
+                                     ▼
+ ┌────────────────────────────────────────────────────────────────────────┐
+ │                    👥 Tester Community & Matching Layer                │
+ │       Tester Portal • Demographic Targeting • Skill & Device Profiling  │
+ │             Task Assignment • Bounty Management • Tester Payouts       │
+ └───────────────────────────────────┬────────────────────────────────────┘
+                                     │
+         ┌───────────────────────────┼───────────────────────────┐
+         ▼                           ▼                           ▼
+┌───────────────────┐       ┌───────────────────┐       ┌───────────────────┐
+│  👤 Human Testers │       │  🤖 AI QA Agents  │       │ 📱 Real Devices   │
+│  Exploratory QA   │       │  browser-use      │       │ STF / scrcpy      │
+│  Usability / UX   │       │  Stagehand / Mid- │       │ GADS Device Farm  │
+│  Accessibility    │       │  scene / OpenHands│       │ iOS & Android Lab │
+└─────────┬─────────┘       └─────────┬─────────┘       └─────────┬─────────┘
+          │                           │                           │
+          └───────────────────────────┼───────────────────────────┘
+                                      │
+                                      ▼
+ ┌────────────────────────────────────────────────────────────────────────┐
+ │                     🗂️ Test Management & Planning                      │
+ │     Kiwi TCMS • TestLink • OpenTMI • Test Plans • Traceability Matrix   │
+ └───────────────────────────────────┬────────────────────────────────────┘
+                                     │
+                                     ▼
+ ┌────────────────────────────────────────────────────────────────────────┐
+ │                     ⚡ Test Automation & Runners                       │
+ │      Playwright • Selenium • Appium • Cypress • Maestro • pytest       │
+ └───────────────────────────────────┬────────────────────────────────────┘
+                                     │
+                                     ▼
+ ┌────────────────────────────────────────────────────────────────────────┐
+ │                     📊 Results, Logs & Telemetry                       │
+ │        Allure Report • ReportPortal • PostHog • Grafana • Loki         │
+ └───────────────────────────────────┬────────────────────────────────────┘
+                                     │
+                                     ▼
+ ┌────────────────────────────────────────────────────────────────────────┐
+ │                     🐞 Defect & Bug Tracking System                    │
+ │               Plane • OpenProject • Redmine • MantisBT • Jira          │
+ └────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 💡 Key Crowdtesting Concepts & Terminology
+
+- **Crowdtesting / Crowdsourced Testing:** Testing performed by distributed remote users and QA specialists under real-world conditions.
+- **Exploratory Testing:** Dynamic testing where test design and execution occur simultaneously, finding edge-case bugs that scripted tests miss.
+- **Real-Device Testing:** Running tests on physical hardware (smartphones, tablets, smart TVs) rather than emulators to detect hardware-specific regressions.
+- **Device Farm:** Centralized hardware rack containing physical mobile devices accessible via web interfaces (e.g. STF, GADS, Appium Device Farm).
+- **Usability (UX) Testing:** Gathering qualitative audio/video recordings and task completion metrics from real end users.
+- **Accessibility (a11y) Testing:** Validating digital applications against WCAG criteria with native screen readers and assistive technology users.
+- **Localization (l10n) Testing:** Verifying translations, currency formatting, timezone behavior, and cultural nuances in local markets.
+- **Payments & Billing Testing:** Testing checkout flows with localized credit cards, digital wallets, and regional payment methods.
+- **Human-in-the-Loop (HITL) Testing:** Combining human judgment with automated or AI-driven testing for nuanced defect evaluation.
+- **Bug Bounty QA:** Reward-driven testing model where participants receive compensation per unique, validated software defect found.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Crowdtesting-Platform&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Crowdtesting-Platform&type=date&legend=top-left)
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are warmly welcomed! To suggest a new SaaS platform or open-source testing tool:
+
+1. **Fork** this repository.
+2. Create a new branch (`git checkout -b add-new-testing-tool`).
+3. Add your entry maintaining alphabetical or rank order, including accurate pricing, free tier limits, or GitHub star badges.
+4. **Commit** your changes (`git commit -m 'Add ToolName to Crowdtesting ecosystem'`).
+5. **Push** to the branch (`git push origin add-new-testing-tool`).
+6. Open a **Pull Request**.
+
+---
+
+## 📜 Disclaimer
+
+*This repository is curated for educational and informational purposes. Product names, logos, brands, and registered trademarks mentioned are property of their respective owners. Pricing, free tier limits, and valuations are estimates based on publicly available data as of August 2026 and are subject to change.*
+
+---
+
+<div align="center">
+
+Made with ❤️ for QA Engineers, Developers, and Product Teams worldwide.
+
+[⬆ Back to Top](#-awesome-crowdtesting-platform-)
+
+</div>
